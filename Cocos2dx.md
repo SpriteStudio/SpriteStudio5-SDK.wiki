@@ -2,7 +2,7 @@
 
 ## 概要
 
-[コンバータ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)で変換した ssbp ファイルを指定してアニメーションを再生するためのプログラムです。
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x 上で再生するためのプログラムです。
 
 ## ご注意
 
@@ -28,27 +28,27 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## 使用手順
 
-- コンバータを使って再生するデータを変換します。
+1. コンバータを使って再生するデータを変換します。
 
  [コンバータの使い方](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
  ※参照イメージはユーザー側で必要な場所にコピーしておいて下さい。
 
-- プログラム側へ組み込みます。
+1. プログラム側へ組み込みます。
 
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
-```
-#include "SS5Player.h"
+  ```
+  #include "SS5Player.h"
  
-auto resman = ss::ResourceManager::getInstance();
-resman->addData("sample.ssbp");
+  auto resman = ss::ResourceManager::getInstance();
+  resman->addData("sample.ssbp");
 
-auto player = ss::Player::create();
-player->setData("sample");		// ssbpファイル名（拡張子不要）
-player->play("anime1");
-player->setPosition(200, 200);
-this->addChild(player);
-```
+  auto player = ss::Player::create();
+  player->setData("sample");		// ssbpファイル名（拡張子不要）
+  player->play("anime1");
+  player->setPosition(200, 200);
+  this->addChild(player);
+  ```
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
