@@ -8,7 +8,8 @@ OPTPiX SpriteStudio 5 SDK
 
 - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール
 - アニメータ：座標変換、補間計算などを行うアニメーションモジュール
-- ドローワー：OpenGL/DirectX を利用した描画モジュール
+- ドローワー：OpenGL を利用した描画モジュール
+ - ※[DirectX 版は現在対応中です](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues/2)
 
 上記モジュールを利用した下記のツールも同梱しています。
 
