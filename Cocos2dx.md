@@ -45,10 +45,12 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
   auto player = ss::Player::create();
   player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("anime1");
+  player->play("anime1");		// アニメーション名を指定(ssae名＋アニメーション名も可能、詳しくは後述)
   player->setPosition(200, 200);
   this->addChild(player);
   ```
+
+  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
