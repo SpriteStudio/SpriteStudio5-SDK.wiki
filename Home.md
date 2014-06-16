@@ -3,7 +3,7 @@ OPTPiX SpriteStudio 5 SDK
 
 概要
 -----------------
-本SDKは、OPTPiX SpriteStudio 5で製作されたデータをユーザーの皆様の再生環境に応じて
+本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータをユーザーの皆様の再生環境に応じて
 柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
 
 - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール
