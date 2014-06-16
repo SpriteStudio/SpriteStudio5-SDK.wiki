@@ -26,6 +26,15 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## 使用手順
 
+- 再生するデータをコンバータを使って変換します。
+
+ [コンバータの使い方](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+
+ ※参照イメージはユーザー側で必要な場所にコピーしておいて下さい。
+
+- プログラム側へ組み込みます。
+
+  例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
 ```
 #include "SS5Player.h"
  
