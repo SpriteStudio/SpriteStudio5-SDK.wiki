@@ -1,0 +1,44 @@
+## 概要
+
+[コンバータ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)で変換した ssbp ファイルを指定してアニメーションを再生するためのプログラムです。
+
+## ご注意
+
+本ソフトウェアは評価版であり、動作検証、評価を目的として配布しているため、
+何らかの不具合が含まれている可能性があることをご了承いただいた上で、
+ご利用いただきますようお願い致します。
+
+## 対応する Cocos2d-x のバージョン
+
+v3.1.1 のみビルドと動作検証をしています。
+
+v2.x.x 系には対応していません。
+
+## 取得場所
+
+Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。
+
+任意のプロジェクトに追加して使用してください。
+
+[master 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/master/Players/Cocos2d-x)
+
+[develop 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/develop/Players/Cocos2d-x)
+
+## 使用手順
+
+```
+#include "SS5Player.h"
+ 
+auto resman = ss::ResourceManager::getInstance();
+resman->addData("sample.ssbp");
+
+auto player = ss::Player::create();
+player->setData("sample");		// ssbpファイル名（拡張子不要）
+player->play("anime1");
+player->setPosition(200, 200);
+this->addChild(player);
+```
+
+## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+
+## [対応予定の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
