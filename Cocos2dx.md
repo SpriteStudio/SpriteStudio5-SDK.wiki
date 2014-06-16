@@ -26,7 +26,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 ## 使用手順
 
-- 再生するデータをコンバータを使って変換します。
+- コンバータを使って再生するデータを変換します。
 
  [コンバータの使い方](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
