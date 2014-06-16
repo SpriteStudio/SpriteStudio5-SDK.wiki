@@ -21,7 +21,7 @@ OPTPiX SpriteStudio 5 SDK
 
 Pull Request について
 -----------------
-Pull Request は大歓迎です！
+Pull Request は大歓迎です！  
 リクエスト送信前にIssue化しておく必要はありません。  
 変更内容はコミット時のコメントに記入していただければ十分です。
 
