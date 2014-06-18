@@ -119,7 +119,32 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 
 ビルド確認環境
----
+------------
 
 - Windows7 Visual Studio 2008 2010 (express)
 - MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
+
+不具合/要望のご報告
+-----------------
+1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください  
+ ページ左の Labels で対象を絞り込めます  
+ 各ラベルの意味は以下の通りです。  
+ #### 内容
+ - [bug] 不具合
+ - [improvement] 改善要望
+ - [enhancement] 機能追加要望
+ - [critical] 致命的なもの
+
+ #### 対象
+ - [Cocos2d-x] SS5Player for Cocos2d-x 関連
+ - [Converter] Ss5Converter 関連
+ - [Viewer] ビューアー関連
+ - [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
+
+1. あった場合、何か追加情報がある場合はコメントに書いてください。
+
+1. ない場合、[New Issue]ボタンを押して新規作成して下さい。
+ - ページ右の [Add Labels] で該当するラベルを選択して下さい。
+ - 概要は Title に
+ - 詳細は Leave a comment に
+ - [Submit new issue] を押して完了です。
