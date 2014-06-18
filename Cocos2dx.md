@@ -1,4 +1,4 @@
-# SS5Player for Cocos2d-x
+# SS5Player for Cocos2d-x α版
 
 ## 概要
 
