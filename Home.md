@@ -3,8 +3,7 @@ OPTPiX SpriteStudio 5 SDK
 
 概要
 -----------------
-本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータをユーザーの皆様の再生環境に応じて
-柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
+本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータをユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
 
 - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール
 - アニメータ：座標変換、補間計算などを行うアニメーションモジュール
@@ -126,8 +125,8 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 不具合/要望のご報告
 -----------------
-1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください  
- ページ左の Labels で対象を絞り込めます  
+1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
+ その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
  #### 内容
  - [bug] 不具合
@@ -145,6 +144,6 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 1. ない場合、[New Issue]ボタンを押して新規作成して下さい。
  - ページ右の [Add Labels] で該当するラベルを選択して下さい。
- - 概要は Title に
- - 詳細は Leave a comment に
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
