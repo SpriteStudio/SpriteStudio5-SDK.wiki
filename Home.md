@@ -54,7 +54,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 実行時にも下記DLLが必要な場合がありますので、実行形式と同じフォルダに配置して下さい。
 viewer_sampleでは本体ソースコードのcmake実行よりも先に下記OpenGL系ライブラリの導入が必要となります。
 
-下記、ライブラリを導入後、SDKのルートフォルダでcmakeの実行を行うと各プラットフォーム毎にビルドが行えるソリューションファイル等が作成されます。
+下記、ライブラリを導入後、SDKを展開してできたフォルダ内にある**Buildフォルダで**cmakeの実行を行うと各プラットフォーム毎にビルドが行えるソリューションファイル等が作成されます。
 
 ただしOPTPiX SpriteStudioのsspj、ssce、ssaeの各XMLファイルの読み込みについては、下記のOpenGL系ライブラリの導入は必要なく、cmakeの実行でビルドが可能です。
 
