@@ -16,6 +16,10 @@ v3.1.1 のみビルドと動作検証をしています。
 
 v2.x.x 系には対応していません。
 
+## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+
+## [対応予定の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
+
 ## 取得場所
 
 Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。
@@ -53,7 +57,3 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/) ※作成中
-
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
-
-## [対応予定の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
