@@ -134,7 +134,6 @@ Windows
 
  - C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　glew-1.11.0\include\GL フォルダをコピーします。
  - C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　glew-1.11.0\lib\Release\Win32\glew32.lib をコピーします。
-		
 
 ####　glfw
  - ダウンロードサイト：http://www.glfw.org/download.html
@@ -170,18 +169,14 @@ Windows
  - Pythonを別のフォルダへインストールした場合は変更を行う。
 
  - ALL_BUILDプロジェクトのビルドを行う。
-	
  - scriptbase_converter は　python27_d.lib　が存在しないためデバッグでのビルドができません。
  - viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。
-
 	
 ####　実行
- - SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成される。
- - SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成される。
-
+ - SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成されます。
+ - SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成されます。
  - scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。
  - viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。
-
 
 MacOSX
 ---
