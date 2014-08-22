@@ -216,7 +216,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 ビルド確認環境
 ------------
 
-- Windows7 Visual Studio 2008 2010 (express)
+- Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
 - MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
 
 不具合/要望のご報告
