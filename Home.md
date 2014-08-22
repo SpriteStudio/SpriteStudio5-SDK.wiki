@@ -85,11 +85,9 @@ http://www.cmake.org/
  - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
  - SpriteStudio5-SDK\Build\project フォルダを作成します。
  - SpriteStudio5-SDK\Build\program フォルダを作成します。
-
 ####　Cmake(cmake-gui)を実行
  - Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。
  - Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。
-
 ####　configureボタンを押す。
  - visual studioのバージョンを選択する画面が表示されるので、
  - Visual Studio 11 2012
