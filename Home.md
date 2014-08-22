@@ -67,13 +67,124 @@ CMake - http://www.cmake.org/　
 
 Windows
 ---
-１．VisualStudioのインストール
+- １．VisualStudioのインストール
 Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
 ※Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
+
 ・ダウンロードサイト
 http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
 
+- ２．CMakeの導入
+・ダウンロードサイト
+http://www.cmake.org/
+	
+CMakeのリンクをクリック。
+ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
+- ３．プロジェクトファイルの作成
+SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
+
+・フォルダの作成
+SpriteStudio5-SDK\Build\project フォルダを作成します。
+SpriteStudio5-SDK\Build\program フォルダを作成します。
+
+・Cmake(cmake-gui)を実行
+Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。
+Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。
+
+・configureボタンを押す。
+visual studioのバージョンを選択する画面が表示されるので、
+Visual Studio 11 2012
+Use default native compilers
+を選択し、Finishボタンを押します。
+
+・画面中央に赤字で次の項目が表示される。
+CMAKE_INSTALL_PREFIX　の Valueをクリックし、
+SpriteStudio5-SDK\Build\program
+を設定しconfigureボタンを押します。
+
+赤で表示される項目がなくなったら、Generateボタンを押します。
+SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。
+
+- ４．ライブラリのインストール
+・Python
+ダウンロードサイト：http://www.python.jp/
+動作確認バージョン：Python 2.7.8
+Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。
+ディフォルトではC:\Python27にインストールが行われます。
+
+・Boost C++ Libraries
+ダウンロードサイト：http://www.boost.org/
+動作確認バージョン：1.56.0
+boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。
+VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）
+
+コマンドプロンプトで次のコマンドを実行します。
+cd (解凍したディレクトリ)
+bootstrap.bat
+
+b2.exe、bjam.exeが作成されます。
+ここではC:\boost\フォルダにインストールします。
+Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。
+
+続けて次のコマンドを実行する。
+b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\
+msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。
+
+・glew
+ダウンロードサイト：http://glew.sourceforge.net/
+動作確認バージョン：1.11.0
+glew-1.11.0-win32.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。
+
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　glew-1.11.0\include\GL フォルダをコピーします。
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　glew-1.11.0\lib\Release\Win32\glew32.lib をコピーします。
+		
+
+・glfw
+ダウンロードサイト：http://www.glfw.org/download.html
+動作確認バージョン：Version 3.0.4
+32-bit Windows binariesをクリックして　glfw-3.0.4.bin.WIN32.zip　をダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。
+
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　glfw-3.0.4.bin.WIN32\include\GLFW フォルダをコピーします。
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　glfw-3.0.4.bin.WIN32\lib-msvc110\glfw3.lib をコピーします。
+
+・AntTweakBar
+ダウンロードサイト：http://anttweakbar.sourceforge.net/doc/
+動作確認バージョン：Version 1.16
+AntTweakBar_116.zip　をダウンロードしzipファイルを解凍後、適当なフォルダに移動します。
+		
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　AntTweakBar\include\AntTweakBar.h をコピーします。
+C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　AntTweakBar\lib\AntTweakBar.lib をコピーします。
+
+- ５．ソリューションのビルド
+・ライブラリパスの設定
+ソリューションを開き、ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。
+scriptbase_converter
+viewer_sample_gl
+
+・プロパティの設定
+VC++ディレクトリを選択
+C/C++＞全般
+追加のインクルードディレクトリに設定されているboostライブラリのパスを変更する。
+C:\boost\include\boost-1_56　へ変更。
+Pythonを別のフォルダへインストールした場合は変更を行う。
+
+リンカー＞全般
+追加のライブラリディレクトリに設定されているboostライブラリのパスを変更する。
+Pythonを別のフォルダへインストールした場合は変更を行う。
+
+ALL_BUILDプロジェクトのビルドを行う。
+	
+scriptbase_converter は　python27_d.lib　が存在しないためデバッグでのビルドができません。
+viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。
+
+	
+- ６．実行
+SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成される。
+SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成される。
+
+scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。
+viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。
 
 
 MacOSX
