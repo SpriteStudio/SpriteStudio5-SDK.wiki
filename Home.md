@@ -70,6 +70,7 @@ Windows
 - １．VisualStudioのインストール
 ** ダウンロードサイト
 http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
+
 Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
 Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
 
@@ -77,8 +78,8 @@ Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできな
 - ２．CMakeの導入
 * ダウンロードサイト
 http://www.cmake.org/
-CMakeのリンクをクリック。
 
+CMakeのリンクをクリック。
 ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
 - ３．プロジェクトファイルの作成
@@ -89,6 +90,7 @@ SpriteStudio5-SDK\Build\project フォルダを作成します。
 SpriteStudio5-SDK\Build\program フォルダを作成します。
 
 * Cmake(cmake-gui)を実行
+
 Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。
 Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。
 
