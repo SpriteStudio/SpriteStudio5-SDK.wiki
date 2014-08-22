@@ -71,7 +71,7 @@ Windows
 Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
 Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
 
-・ダウンロードサイト
+--ダウンロードサイト
 
 http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
 
