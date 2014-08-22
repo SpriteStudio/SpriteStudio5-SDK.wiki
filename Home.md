@@ -67,24 +67,13 @@ CMake - http://www.cmake.org/　
 
 Windows
 ---
-- glew  
-http://glew.sourceforge.net/
+１．VisualStudioのインストール
+Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
+※Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
+・ダウンロードサイト
+http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
 
-1.10.0でのビルドと動作を確認しています。
-Windowsの場合のみ導入が必要です。
-下記にビルド済みバイナリもあります。
-  
-- glfw3	
-http://www.glfw.org/
 
-3.0.1での動作を確認しています。
-Windows版ではビルド済みバイナリがあります。
-	
-- anttweakbar
-http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
-
-1.16で動作を確認しています。
-Windows版ではビルド済みのバイナリがあります。
 
 
 MacOSX
