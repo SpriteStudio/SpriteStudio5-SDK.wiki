@@ -67,27 +67,27 @@ CMake - http://www.cmake.org/　
 
 Windows
 ---
-1. VisualStudioのインストール
-####　ダウンロードサイト
- - http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
+####　VisualStudioのインストール
+ - ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
  - Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
  - Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
 
 
-2. CMakeの導入
-####　ダウンロードサイト
-http://www.cmake.org/
+####　CMakeの導入
+ - ダウンロードサイト：http://www.cmake.org/
  - CMakeのリンクをクリック。
  - ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
-3. プロジェクトファイルの作成
-####　フォルダの作成
+####　プロジェクトファイルの作成
+ - フォルダの作成
  - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
  - SpriteStudio5-SDK\Build\project フォルダを作成します。
  - SpriteStudio5-SDK\Build\program フォルダを作成します。
+
 ####　Cmake(cmake-gui)を実行
  - Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。
  - Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。
+
 ####　configureボタンを押す。
  - visual studioのバージョンを選択する画面が表示されるので、
  - Visual Studio 11 2012
@@ -102,8 +102,8 @@ http://www.cmake.org/
  - 赤で表示される項目がなくなったら、Generateボタンを押します。
  - SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。
 
-4. ライブラリのインストール
-####　Python
+####　ライブラリのインストール
+ - Python
  - ダウンロードサイト：http://www.python.jp/
  - 動作確認バージョン：Python 2.7.8
  - Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。
@@ -152,13 +152,13 @@ http://www.cmake.org/
  - C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　AntTweakBar\include\AntTweakBar.h をコピーします。
  - C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　AntTweakBar\lib\AntTweakBar.lib をコピーします。
 
-5. ソリューションのビルド
-####　ライブラリパスの設定
+####　ソリューションのビルド
+ - ライブラリパスの設定
  - ソリューションを開き、ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。
  - scriptbase_converter
  - viewer_sample_gl
 
-####　プロパティの設定
+ - プロパティの設定
  - VC++ディレクトリを選択
  - C/C++＞全般
  - 追加のインクルードディレクトリに設定されているboostライブラリのパスを変更する。
@@ -175,7 +175,7 @@ http://www.cmake.org/
  - viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。
 
 	
-6. 実行
+####　実行
  - SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成される。
  - SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成される。
 
