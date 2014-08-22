@@ -76,12 +76,12 @@ Windows
 
 2. CMakeの導入
 ####　ダウンロードサイト
- - http://www.cmake.org/
+http://www.cmake.org/
  - CMakeのリンクをクリック。
  - ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
 3. プロジェクトファイルの作成
-SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
+ - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
 
 ####　フォルダの作成
  - SpriteStudio5-SDK\Build\project フォルダを作成します。
