@@ -67,7 +67,7 @@ CMake - http://www.cmake.org/　
 
 Windows
 ---
-- １．VisualStudioのインストール
+1. VisualStudioのインストール
 * ダウンロードサイト
 http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
 
@@ -75,14 +75,14 @@ Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
 Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。
 
 
-- ２．CMakeの導入
+2. CMakeの導入
 * ダウンロードサイト
 http://www.cmake.org/
 
 CMakeのリンクをクリック。
 ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
-- ３．プロジェクトファイルの作成
+3. プロジェクトファイルの作成
 SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
 
 * フォルダの作成
@@ -108,7 +108,7 @@ SpriteStudio5-SDK\Build\program
 赤で表示される項目がなくなったら、Generateボタンを押します。
 SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。
 
-- ４．ライブラリのインストール
+4. ライブラリのインストール
 ・Python
 ダウンロードサイト：http://www.python.jp/
 動作確認バージョン：Python 2.7.8
@@ -158,7 +158,7 @@ AntTweakBar_116.zip　をダウンロードしzipファイルを解凍後、適�
 C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\include に　AntTweakBar\include\AntTweakBar.h をコピーします。
 C:\Program Files (x86)\Microsoft Visual Studio 11.0\VC\lib　に　AntTweakBar\lib\AntTweakBar.lib をコピーします。
 
-- ５．ソリューションのビルド
+5. ソリューションのビルド
 ・ライブラリパスの設定
 ソリューションを開き、ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。
 scriptbase_converter
@@ -181,7 +181,7 @@ scriptbase_converter は　python27_d.lib　が存在しないためデバッグ
 viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。
 
 	
-- ６．実行
+6. 実行
 SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成される。
 SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成される。
 
