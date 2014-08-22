@@ -68,7 +68,7 @@ CMake - http://www.cmake.org/　
 Windows
 ---
 - １．VisualStudioのインストール
-* * ダウンロードサイト
+* ダウンロードサイト
 http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673
 
 Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。
