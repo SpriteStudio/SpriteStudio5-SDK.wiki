@@ -81,9 +81,8 @@ http://www.cmake.org/
  - ダウンロードのリンク画像をクリックするとダウンロードが始まります。
 
 3. プロジェクトファイルの作成
- - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
-
 ####　フォルダの作成
+ - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
  - SpriteStudio5-SDK\Build\project フォルダを作成します。
  - SpriteStudio5-SDK\Build\program フォルダを作成します。
 
