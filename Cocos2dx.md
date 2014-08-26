@@ -12,9 +12,9 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 
 ## 対応する Cocos2d-x のバージョン
 
-v3.1.1 のみビルドと動作検証をしています。
+v3.2 での動作検証をしています。
 
-v2.x.x 系には対応していません。
+v2.2.5 での動作検証をしています。
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
@@ -49,7 +49,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
   auto player = ss::Player::create();
   player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("anime1");		// アニメーション名を指定(ssae名＋アニメーション名も可能、詳しくは後述)
+  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
   player->setPosition(200, 200);
   this->addChild(player);
   ```
