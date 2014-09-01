@@ -94,7 +94,7 @@ Windows
  - Use default native compilers
  - を選択し、Finishボタンを押します。
 
-####　画面中央に表示される赤字で項目の変更
+####　画面中央に赤字で表示される項目の変更
  - CMAKE_INSTALL_PREFIX　の Valueをクリックし、
  - SpriteStudio5-SDK\Build\program
  - を設定しconfigureボタンを押します。
