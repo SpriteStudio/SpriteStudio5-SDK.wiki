@@ -14,7 +14,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Cocos2d-x
 
 v3.2 での動作検証をしています。
 
-v2.2.5 での動作検証をしています。
+v2.2.5 での動作検証をしています。（Xcodeではビルドができないようです。対応中）
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
