@@ -26,9 +26,9 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 任意のプロジェクトに追加して使用してください。
 
-[master 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/master/Players/Cocos2d-x)
+[master 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/master/Players/)
 
-[develop 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/develop/Players/Cocos2d-x)
+[develop 版](https://github.com/SpriteStudio/SpriteStudio5-SDK/tree/develop/Players/)
 
 ## 使用手順
 
