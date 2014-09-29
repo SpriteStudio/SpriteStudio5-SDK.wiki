@@ -59,9 +59,11 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## 制限
-  cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
-  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないとSS5と描画結果が異なります。
+  ・cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
+  ・cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないとSS5と描画結果が異なります。
+  ```
   //平行投影の設定
   director->setProjection(kCCDirectorProjection2D);
+  ```
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/) ※作成中
