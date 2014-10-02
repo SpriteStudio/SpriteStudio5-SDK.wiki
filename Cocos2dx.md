@@ -59,6 +59,8 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## 制限される機能
+
+- X回転、Y回転について
   cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
   
   cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。
@@ -72,5 +74,11 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   Z回転とX回転またはY回転を組み合わせると描画結果がSS5と異なります。
 
   ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。
+
+- Ver.4互換について
+  
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SpriteStudio本体と描画結果が異なります。
+  アニメーションを作成する場合、すべてチェックを外した状態で作成してください。
+
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/) ※作成中
