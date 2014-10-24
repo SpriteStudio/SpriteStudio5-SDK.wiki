@@ -1,0 +1,76 @@
+# ssbpLib
+
+## 概要
+
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを再生するための情報を作成するアニメータです。
+C++で作成されており、ssbpLib自体はファイルの読み込み、描画の機能を持っていません。
+ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。
+ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 5 で作成したアニメーションを表示させる事ができます。
+
+## ご注意
+
+本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、
+何らかの不具合が含まれている可能性があることをご了承いただいた上で、
+ご利用いただきますようお願い致します。
+
+## サンプルプログラム
+
+DXライブラリでアニメーションを再生するサンプルプログラムを付属していますので移植する際の参考にしてください。
+
+SpriteStudio5-SDK\samples\ssbpLib\basic
+
+## 使用手順
+
+1. コンバータを使って再生するデータを変換します。
+
+ [コンバータの使い方](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+
+ ※参照イメージはユーザー側で必要な場所にコピーしておいて下さい。
+
+ ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
+
+1. プログラム側へ組み込みます。
+
+  例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
+  ```
+  #include "SS5Player.h"
+ 
+  auto resman = ss::ResourceManager::getInstance();
+  resman->addData("sample.ssbp");
+
+  auto player = ss::Player::create();
+  player->setData("sample");		// ssbpファイル名（拡張子不要）
+  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
+  player->setPosition(200, 200);
+  this->addChild(player);
+  ```
+
+  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
+
+## 制限される機能
+
+- X回転、Y回転について
+
+  cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
+  
+  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。
+
+  ```
+  auto director = Director::getInstance();
+  //平行投影の設定
+  director->setProjection(kCCDirectorProjection2D);
+  ```
+
+  Z回転とX回転またはY回転を組み合わせると描画結果がSS5と異なります。
+
+- 乗算ブレンドについて
+
+  ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。
+
+- Ver.4互換について
+  
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。
+  すべてチェックを外した状態でアニメーションを作成してください。
+
+
+## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
