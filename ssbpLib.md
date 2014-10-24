@@ -82,4 +82,9 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
   アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。
 
 
+## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+
+## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
+
+
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/ssbpLib/index.html)
