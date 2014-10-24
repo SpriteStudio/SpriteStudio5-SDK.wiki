@@ -13,6 +13,7 @@
 
 ### プレイヤー
 - [for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)
+- [ssbpLib](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpLib)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
