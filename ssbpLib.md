@@ -4,6 +4,8 @@
 
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを再生するための情報を作成するアニメータです。
 C++で作成されており、ssbpLib自体はファイルの読み込み、描画の機能を持っていません。
+
+
 ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。
 ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 5 で作成したアニメーションを表示させる事ができます。
 
@@ -19,8 +21,10 @@ DXライブラリでアニメーションを再生するサンプルプログラ
 VisualStadioでDXライブラリの設定を行い、sssample.cppファイルと、SSPlayerフォルダをプロジェクトに追加してください。
 Resourcesフォルダの中身を実行ファイルと同じ場所か、デバッグ＞作業ディレクトリに設定したフォルダにコピーしてください。
 
+
 Visual Studio Express 2013 for Windows Desktop、DXライブラリで動作を確認しています。
 ssbpとpngがあれば再生する事ができますが、Resourcesフォルダにsspjも含まれています。
+
 
 SpriteStudio5-SDK\samples\ssbpLib\basic
 
