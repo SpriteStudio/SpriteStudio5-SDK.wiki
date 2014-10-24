@@ -1,4 +1,4 @@
-# ssbpLib
+# ssbpLib v1.0
 
 ## 概要
 
