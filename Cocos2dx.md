@@ -84,4 +84,4 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   すべてチェックを外した状態でアニメーションを作成してください。
 
 
-## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/) ※作成中
+## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
