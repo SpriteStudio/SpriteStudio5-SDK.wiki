@@ -16,6 +16,11 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 ## サンプルプログラム
 
 DXライブラリでアニメーションを再生するサンプルプログラムを付属していますので移植する際の参考にしてください。
+VisualStadioでDXライブラリの設定を行い、sssample.cppファイルと、SSPlayerフォルダをプロジェクトに追加してください。
+Resourcesフォルダの中身を実行ファイルと同じ場所か、デバッグ＞作業ディレクトリに設定したフォルダにコピーしてください。
+
+Visual Studio Express 2013 for Windows Desktop、DXライブラリで動作を確認しています。
+ssbpとpngがあれば再生する事ができますが、Resourcesフォルダにsspjも含まれています。
 
 SpriteStudio5-SDK\samples\ssbpLib\basic
 
@@ -42,35 +47,35 @@ SpriteStudio5-SDK\samples\ssbpLib\basic
   player->setData("sample");		// ssbpファイル名（拡張子不要）
   player->play("anime1");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
   player->setPosition(200, 200);
-  this->addChild(player);
+
+  //メインループで呼び出してください。
+  ssplayer->update(dt);			//プレイヤーの更新
+  ssplayer->draw();			//プレイヤーの描画
   ```
 
-  その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
+  その他の再生、制御方法については SS5Player.hのPlayer クラスのコメントをご覧ください。
+
+## プラットフォーム対応
+
+ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処理を作成する必要のある関数がまとめられています。
+  
+- sspjファイルの読み込み 
+- テクスチャの作成、解放 
+- パーツの表示
+
+を作成環境に合わせてカスタマイズしてください。
 
 ## 制限される機能
 
-- X回転、Y回転について
-
-  cocos2d-x Ver2.x対応のSS5PlayerはX回転、Y回転に対応していません。
+- カラーブレンドについて
   
-  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS5と異なります。
-
-  ```
-  auto director = Director::getInstance();
-  //平行投影の設定
-  director->setProjection(kCCDirectorProjection2D);
-  ```
-
-  Z回転とX回転またはY回転を組み合わせると描画結果がSS5と異なります。
-
-- 乗算ブレンドについて
-
-  ブレンド方法に乗算を設定したパーツの描画結果がSS5と異なります。
+  カラーブレンドは独自のシェーダーを作成しないと実現できないと思います。
+  サンプルではシェーダーの部分はコメントになっているため、作成する場合はssShader_frag.h、CustomSpriteのコメントとなってるシェーダー処理を参考にしてください。
 
 - Ver.4互換について
   
-  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。
-  すべてチェックを外した状態でアニメーションを作成してください。
+  Ver.4互換設定には対応しておりません。
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。
 
 
-## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/ssbpLib/index.html)
