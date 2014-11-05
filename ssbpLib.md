@@ -47,18 +47,49 @@ SpriteStudio5-SDK\samples\ssbpLib\basic
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
   ```
   #include "SS5Player.h"
- 
-  auto resman = ss::ResourceManager::getInstance();
-  resman->addData("sample.ssbp");
+  
+  // SS5プレイヤーの宣言
+  ss::Player *ssplayer;
+  ss::ResourceManager *resman;
 
-  auto player = ss::Player::create();
-  player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("anime1");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
-  player->setPosition(200, 200);
+
+  //リソースマネージャの作成
+  resman = ss::ResourceManager::getInstance();
+  //プレイヤーの作成
+  ssplayer = ss::Player::create();
+
+  //アニメデータをリソースに追加
+  //それぞれのプラットフォームに合わせたパスへ変更してください。
+  resman->addData("character_template_comipo\\character_template1.ssbp");
+  //プレイヤーにリソースを割り当て
+  ssplayer->setData("character_template1");					// ssbpファイル名（拡張子不要）
+  //再生するモーションを設定
+  ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
+
+
+  //表示位置を設定
+  ssplayer->setPosition(1280/2, 720);
+  //スケール設定
+  ssplayer->setScale(0.5f, 0.5f);
+  //回転を設定
+  ssplayer->setRotation(0.0f, 0.0f, 0.0f);
+  //透明度を設定
+  ssplayer->setAlpha(255);
+  //反転を設定
+  ssplayer->setFlip(false, false);
+
 
   //メインループで呼び出してください。
-  ssplayer->update(dt);			//プレイヤーの更新
-  ssplayer->draw();			//プレイヤーの描画
+  ssplayer->update(dt);					//プレイヤーの更新
+  ssplayer->draw();						//プレイヤーの描画
+
+
+  終了処理で resman、player を delete してください。
+  //テクスチャの解放
+  resman->releseTexture("character_template1");
+  //SS5Playerの削除
+  delete (ssplayer);
+  delete (resman);
   ```
 
   その他の再生、制御方法についてはサンプルプログラムや SS5Player.hのPlayer クラスのコメントをご覧ください。
