@@ -2,8 +2,8 @@
 
 ## 概要
 
-OPTPiX SpriteStudio 5 で作成したアニメーションをHSP（http://hsp.tv）
-で再生するサンプルプログラムです。
+OPTPiX SpriteStudio 5 で作成したアニメーションをHSP（http://hsp.tv/
+）で再生するサンプルプログラムです。
 
 SpriteStudio5-SDK(https://github.com/SpriteStudio/SpriteStudio5-SDK)に含まれる
 Ss5Converterを使用してsspjからsspbを作成します。
