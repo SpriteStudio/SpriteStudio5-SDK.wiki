@@ -10,6 +10,7 @@
 ### ツール
 - [ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)
 - [コンバータ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+- [PlayStationMobile](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)
 
 ### プレイヤー
 - [for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)
