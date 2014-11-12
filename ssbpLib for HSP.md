@@ -53,4 +53,5 @@ SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio Express for Windows 
 ## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
 
 
-## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/ssbpLib/index.html)
+## リファレンス
+SS5Playerフォルダにあるreadme.txtを参照してください。
