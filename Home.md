@@ -14,12 +14,12 @@ OPTPiX SpriteStudio 5 SDK
 
 - ビューアー：Windows/Mac 用ビューアーサンプル
 - コンバータ：SpriteStudio 5 形式のファイルから独自のファイル形式へ変換します。
+- PlayStationMobile：PlayStationMobile SDK で使用しやすいxml形式に変換するコンバータです。
 
 コンバートしたアニメデータを再生するためのプレイヤーが同梱されています。
 
 - SS5Player for cocos2d-x：cocos2d-xでアニメの再生を行うためのプレイヤーです。
 - ssbpLib：C++環境でアニメを再生するための汎用ライブラリです。
-- PlayStationMobile：PlayStationMobile SDK で使用しやすいxml形式に変換するコンバータです。
 
 プレイヤーを使用したサンプルプログラムが含まれています。
 
