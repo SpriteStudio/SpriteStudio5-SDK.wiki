@@ -19,6 +19,13 @@ OPTPiX SpriteStudio 5 SDK
 
 - SS5Player for cocos2d-x：cocos2d-xでアニメの再生を行うためのプレイヤーです。
 - ssbpLib：C++環境でアニメを再生するための汎用ライブラリです。
+- PlayStationMobile：PlayStationMobile SDK で使用しやすいxml形式に変換するコンバータです。
+
+プレイヤーを使用したサンプルプログラムが含まれています。
+
+- cocos2d-xでのアニメ再生サンプルプログラム
+- DXライブラ＋sspbLibを使用したアニメ再生サンプルプログラム
+- HSP＋sspbLibを使用したアニメ再生サンプルプログラム
 
 以上で構成されています。
 
