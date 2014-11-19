@@ -10,6 +10,9 @@ v3.2 での動作検証をしています。
 
 v2.2.5 での動作検証をしています。
 
+**※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
+また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
+
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
 ## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
