@@ -11,6 +11,12 @@ plistConverter は OPTPiX SpriteStudio 5 のスプライトシート機能で出
 - plistConverter_src.zip：コンバータのソースコードです。
 - textuerpack.zip：コンバートしたXMLを使用して画像を表示するPSM用のサンプルプログラムです。
 
+## ご注意
+
+本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、
+何らかの不具合が含まれている可能性があることをご了承いただいた上で、
+ご利用いただきますようお願い致します。
+
 ## 取得方法
 - SpriteStudio5-SDK\Tools\PlayStationMobileに格納されています。  
 ・Windowsで使用する事ができます。 
@@ -38,12 +44,6 @@ plistConverter は OPTPiX SpriteStudio 5 のスプライトシート機能で出
 
 ## ビルド方法
 Visual Studio Express 2013 for Windows DesktopでplistConverter_src.zipないのplistConverter.slnを開きビルドしてください。
-
-## ご注意
-
-本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、
-何らかの不具合が含まれている可能性があることをご了承いただいた上で、
-ご利用いただきますようお願い致します。
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Converter%2Cbug&page=1&state=open)
 
