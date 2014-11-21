@@ -1,4 +1,6 @@
-# PlayStationMobile
+# SS5Player for PlayStationMobile
+
+
 
 # plistConverter
 ## 概要
