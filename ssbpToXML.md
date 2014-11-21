@@ -2,7 +2,7 @@
 
 ## 概要
 
-ssbpToXML は Ss5Converter で出力したsspbファイルをPlayStationMobile SDK等でXML形式に変換するコンバータです。 
+ssbpToXML は Ss5Converter で出力したsspbファイルをPlayStationMobile SDK等で使用しやすいXML形式に変換するコンバータです。 
 
 ソースファイルを公開していますので自由にカスタマイズすることが可能です。  
 コンバータはVisual Studio Express 2013 for Windows Desktopでビルドする事ができます。
