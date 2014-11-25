@@ -26,6 +26,7 @@ OPTPiX SpriteStudio 5 SDK
 - cocos2d-xでのアニメ再生サンプルプログラム
 - DXライブラ＋sspbLibを使用したアニメ再生サンプルプログラム
 - HSP＋sspbLibを使用したアニメ再生サンプルプログラム
+- PlayStationMobile SDKでのアニメ再生サンプルプログラム
 
 以上で構成されています。
 
