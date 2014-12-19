@@ -6,7 +6,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを PlayStati
 
 ## 対応する PlayStationMobile のバージョン
 
-PlayStation(R)Mobile SDK 1.21 での動作検証をしています。
+PlayStation(R)Mobile SDK 2.00 での動作検証をしています。
 
 ## 使用手順
 
