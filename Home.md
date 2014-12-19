@@ -13,7 +13,7 @@ OPTPiX SpriteStudio 5 SDK
 上記モジュールを利用した下記のツールも同梱しています。
 
 - ビューアー：Windows/Mac 用ビューアーサンプル
-- コンバータ：SpriteStudio 5 形式のファイルから独自のファイル形式へ変換します。
+- コンバータ：SpriteStudio 5 形式のファイルから汎用バイナリファイルssbpへ変換します。
 - PlayStationMobile：PlayStationMobile SDK で使用しやすいxml形式に変換するコンバータです。
 
 Sprite Studio 5で作成したアニメデータを再生するためのプレイヤーが同梱されています。
