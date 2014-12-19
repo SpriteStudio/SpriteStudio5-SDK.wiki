@@ -35,22 +35,22 @@ Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 �
 
 - sspjファイルをプロジェクトにインポートする
 
-- sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
-- sspjアセットと、必要なテクスチャがロードされます。
-- sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
+  - sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
+  - sspjアセットと、必要なテクスチャがロードされます。
+  - sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
 
 - Actorから利用する
 
-- Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
-- 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
-- 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+  - Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
+  - 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
+  - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
 
 - HUDに利用する
 
-- SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
-- Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
-- 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+  - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
+  - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
+  - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
 
 ##サンプルプログラム
