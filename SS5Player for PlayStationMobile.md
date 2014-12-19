@@ -32,6 +32,8 @@ PlayStation(R)Mobile SDK 2.00 での動作検証をしています。
 
   4MB程度のXMLを読み込みとPSMが落ちる場合があります。その場合はSpriteStudioのプロジェクトを分けてxmlファイルを出力してください。
 
+  PSVitaではXMLの読み込みに時間がかかります。ロードに時間がかかりすぎる場合は、必要なアニメのみを含めたり、プロジェクトをわけで分割でロードするなどの工夫を行ってください。
+
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
 
 ## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
