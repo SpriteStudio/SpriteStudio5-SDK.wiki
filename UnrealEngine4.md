@@ -21,6 +21,7 @@ Players フォルダの Unreal Engine 4 フォルダの中にソースファイ�
 ## SpriteStudio5 Player for UE4 プラグインの使用方法
 
 - プラグインをプロジェクトに組み込む手順
+
 １．
 プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
 SpriteStudio5フォルダをコピーします。
