@@ -22,35 +22,35 @@ Players フォルダの Unreal Engine 4 フォルダの中にソースファイ�
 
 - プラグインをプロジェクトに組み込む手順
 
-１．
-プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
+  - １．プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
 SpriteStudio5フォルダをコピーします。
 
-２．
-プロジェクトを開き、UnrealEngine4の下記のメニューからPluginsウィンドウを開きます。
+  - ２．プロジェクトを開き、UnrealEngine4の下記のメニューからPluginsウィンドウを開きます。
   Window -> Plugins
 
-３．
+  - ３．
 Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 を選択します。
 
-４．
-OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
+  - ４．OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
 
 - sspjファイルをプロジェクトにインポートする
-sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
-sspjアセットと、必要なテクスチャがロードされます。
-sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
+
+- sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
+- sspjアセットと、必要なテクスチャがロードされます。
+- sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
 
 - Actorから利用する
-Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
-追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
-具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+
+- Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
+- 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
+- 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
 
 - HUDに利用する
-SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
-Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
-具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+
+- SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
+- Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
+- 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
 
 ##サンプルプログラム
