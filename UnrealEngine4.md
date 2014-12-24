@@ -12,7 +12,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&page=1&state=open)
 
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=UnrealEngine4&page=1&state=open)
+## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
 
 ## 取得場所
 
