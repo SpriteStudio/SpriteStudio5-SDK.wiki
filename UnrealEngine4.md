@@ -1,4 +1,4 @@
-# SS5Player for Unreal Engine 4 v0.9プレビュー版
+# SS5Player for Unreal Engine 4 v0.9 プレビュー版
 
 ## 概要
 
@@ -10,9 +10,9 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
 - ソースコードは UE4.4/4.5/4.6 に対応しています。
 
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&page=1&state=open)
 
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
+## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=UnrealEngine4&page=1&state=open)
 
 ## 取得場所
 
