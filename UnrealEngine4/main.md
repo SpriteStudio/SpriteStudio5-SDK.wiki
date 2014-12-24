@@ -1,4 +1,4 @@
-# SS5Player for Unreal Engine 4 v0.9 プレビュー版
+# SS5Player for Unreal Engine 4 v0.9 Preview
 
 ## 概要
 
