@@ -244,6 +244,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
  #### 対象
  - [Cocos2d-x] SS5Player for Cocos2d-x 関連
+ - [UnrealEngine4] SS5Player for UnrealEngine4 関連
  - [Converter] Ss5Converter 関連
  - [Viewer] ビューアー関連
  - [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
