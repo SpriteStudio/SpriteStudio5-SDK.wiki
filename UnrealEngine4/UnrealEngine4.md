@@ -18,7 +18,7 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 
 Players フォルダの Unreal Engine 4 フォルダの中にソースファイルがあります。
 
-## <a id="how_to_use">SpriteStudio5 Player for UE4 プラグインの使用方法
+## <a name="how_to_use">SpriteStudio5 Player for UE4 プラグインの使用方法
 
 - プラグインをプロジェクトに組み込む手順
 
@@ -58,7 +58,7 @@ Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 �
 - SpriteStudio5-SDK\samples\Unreal Engine 4にUnreal Engine 4のサンプルプロジェクトが含まれています。
 - v4.4.3 での動作検証をしています。
 
-## <a id="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合について
+## <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合について
 
 このプラグインは UE4.4/4.5/4.6に対応しています。
 但し、UE4.5/4.6で全機能を使用するためには、エンジンコードを修正する必要があります。
@@ -85,7 +85,7 @@ SpriteStudio5フォルダをコピーします。
   - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
 
 
-## <a id="restriction">制限される機能
+## <a name="restriction">制限される機能
 
 - パーツのαブレンド方法について
 
