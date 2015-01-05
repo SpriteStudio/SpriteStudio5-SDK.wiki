@@ -5,7 +5,7 @@
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
 プラグイン形式で提供しています。
 
-## 対応する Unreal Engine 4 のバージョン
+## <a name="supported_ue4_version">対応している Unreal Engine 4 のバージョン
 
 - ビルド済みプラグインは、UE4.4 Windows版のみに対応しています。
 - その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
