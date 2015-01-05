@@ -17,9 +17,9 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。  
 続けてインストール手順に従いプラグインを組み込んで下さい。
 
-## <a name="how_to_install">インストール手順
+## <a name="how_to_install">プラグインをインストールする
 
-下記の手順でプラグインをプロジェクトに組み込みます。
+はじめに下記の手順でUnrealEngineにプラグインをインストールしておきます。
 
 1. プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
 SpriteStudio5フォルダをコピーします。
