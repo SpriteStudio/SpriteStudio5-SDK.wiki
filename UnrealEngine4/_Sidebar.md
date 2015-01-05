@@ -3,7 +3,7 @@
 - [対応しているUE4のバージョン](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#supported_ue4_version)
 
 ### アップデート
-- [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&page=1&state=open)
+- [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
 
 ### プラグインの準備
