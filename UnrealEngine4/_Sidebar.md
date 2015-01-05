@@ -6,7 +6,8 @@
 - [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
 
 ### 使い方
-- [手順](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#how_to_use)
+- [インストール手順](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#how_to_install)
+- [再生方法](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#how_to_use)
 - [UE4.5、UE4.6で使用する方法](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#for_ue4_5_4_6)
 
 ### ご注意
