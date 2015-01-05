@@ -2,7 +2,8 @@
 
 ## 概要
 
-OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal Engine 4 上で再生するためのプログラムです。  
+プラグイン形式で提供しています。
 
 ## 対応する Unreal Engine 4 のバージョン
 
@@ -10,60 +11,56 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
 - ソースコードは UE4.4/4.5/4.6 に対応しています。
 
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&page=1&state=open)
+## <a name="download">ダウンロード
 
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
+本SDKのリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
+再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。
+続けてインストール手順に従いプラグインを組み込んで下さい。
 
-## 取得場所
+## <a name="how_to_install">インストール手順
 
-Players フォルダの Unreal Engine 4 フォルダの中にソースファイルがあります。
+下記の手順でプラグインをプロジェクトに組み込みます。
 
-## <a name="how_to_use">SpriteStudio5 Player for UE4 プラグインの使用方法
-
-- プラグインをプロジェクトに組み込む手順
-
-  - １．プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
+1. プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
 SpriteStudio5フォルダをコピーします。
 
-  - ２．プロジェクトを開き、UnrealEngine4の下記のメニューからPluginsウィンドウを開きます。
+2. プロジェクトを開き、UnrealEngine4の下記のメニューからPluginsウィンドウを開きます。
   Window -> Plugins
 
-  - ３．
-Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 を選択します。
+3. Pluginsウィンドウの左側のリストから、Installed -> SpriteStudio5 を選択します。
 
-  - ４．OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
+4. OPTPiX SpriteStudio5 Player for UE4 の「Enabled」チェックボックスをONにします。
 
-- sspjファイルをプロジェクトにインポートする
+## <a name="how_to_use">使い方
+
+### sspjファイルをプロジェクトにインポートする
 
   - sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
   - sspjアセットと、必要なテクスチャがロードされます。
   - sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
 
-- Actorから利用する
+### Actorから利用する
 
   - Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
   - 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
   - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
-
-- HUDに利用する
+### HUDに利用する
 
   - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
   - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
   - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
-
-## <a id="sample_program">サンプルプログラム
+## <a name="sample_program">サンプルプログラム
 
 - SpriteStudio5-SDK\samples\Unreal Engine 4にUnreal Engine 4のサンプルプロジェクトが含まれています。
 - v4.4.3 での動作検証をしています。
 
-## <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する場合について
+## <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する方法
 
 このプラグインは UE4.4/4.5/4.6に対応しています。
 但し、UE4.5/4.6で全機能を使用するためには、エンジンコードを修正する必要があります。
 詳細は SsVersion.h をご確認下さい。
-
 
   - １．プロジェクトフォルダ（.uprojectファイルが存在するフォルダ）のPluginsフォルダ以下に、
 SpriteStudio5フォルダをコピーします。
@@ -83,7 +80,6 @@ SpriteStudio5フォルダをコピーします。
 デフォルトでは UE4.4 用の設定になっています。
 
   - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
-
 
 ## <a name="restriction">制限される機能
 
