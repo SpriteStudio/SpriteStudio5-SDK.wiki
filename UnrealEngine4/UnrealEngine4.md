@@ -33,23 +33,25 @@ SpriteStudio5フォルダをコピーします。
 
 ## <a name="how_to_use">使い方
 
-### sspjファイルをプロジェクトにインポートする
+### <a name="how_to_import">アニメーションをインポートする
 
-  - sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
-  - sspjアセットと、必要なテクスチャがロードされます。
-  - sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
+アニメーションはsspjファイル単位でインポートします。
 
-### Actorから利用する
+ - sspjファイルをContentBrowserにドラッグ＆ドロップして下さい。
+ - sspjアセットと、必要なテクスチャがロードされます。
+ - sspjアセットをダブルクリックすると、ビューアが起動し、内容を確認出来ます。
 
-  - Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
-  - 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
-  - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+### <a name="how_to_play">アニメーションを再生する
 
-### HUDに利用する
+#### Actorから利用する
+ - Actorを継承したBluePrintを作成し、Componentに「SsPlayer」を追加します。
+ - 追加したSsPlayerの「SsAsset」プロパティに、インポートしたsspjアセットをセットします。
+ - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
-  - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
-  - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
-  - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
+#### HUDに利用する
+ - SsHUDを継承したBluePrintを作成し、GameModeのHUDに登録します。
+ - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
+ - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
 ## <a name="sample_program">サンプルプログラム
 
