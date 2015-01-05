@@ -11,13 +11,15 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
 - ソースコードは UE4.4/4.5/4.6 に対応しています。
 
-## <a name="download">ダウンロード
+## <a name="ready">プラグインの準備
 
-本SDKのリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
+### <a name="download">取得する
+
+[本SDK](https://github.com/SpriteStudio/SpriteStudio5-SDK)のリポジトリをFork、Clone、またはzip形式でダウンロードし、ローカルにコピーしてください。  
 再生に必要なファイルはすべて `SpriteStudio5-SDK/Players/Unreal Engine 4` 内にまとまっています。  
-続けて[下記の手順](#how_to_install)に従いプラグインを組み込んで下さい。
+続けて[下記の手順](#how_to_install)に従いプラグインをインストールします。
 
-## <a name="how_to_install">プラグインをインストールする
+### <a name="how_to_install">インストールする
 
 はじめに下記の手順でUnrealEngineにプラグインをインストールしておきます。
 
@@ -55,7 +57,7 @@ SpriteStudio5フォルダをコピーします。
 
 ## <a name="sample_program">サンプルプログラム
 
-- SpriteStudio5-SDK\samples\Unreal Engine 4にUnreal Engine 4のサンプルプロジェクトが含まれています。
+- `SpriteStudio5-SDK\samples\Unreal Engine 4`にUnreal Engine 4のサンプルプロジェクトが含まれています。
 - v4.4.3 での動作検証をしています。
 
 ## <a name="for_ue4_5_4_6">UE4.5、UE4.6で使用する方法
