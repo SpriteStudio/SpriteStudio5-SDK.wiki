@@ -82,7 +82,7 @@ SpriteStudio5フォルダをコピーします。
 
 ## <a name="sample_program">サンプルプログラム
 
-- `SpriteStudio5-SDK\samples\Unreal Engine 4`にUnreal Engine 4のサンプルプロジェクトが含まれています。
+- `SpriteStudio5-SDK\samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
 - v4.4.3 での動作検証をしています。
 
 ## <a name="restriction">制限される機能
