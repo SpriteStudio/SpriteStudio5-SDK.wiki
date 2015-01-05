@@ -19,5 +19,11 @@
 ### ご注意
 - [制限](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#restriction)
 
-### お問い合わせ
-- [不具合、要望のご報告](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#report_issue)
+### [お問い合わせ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#inquiry)
+- <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
+- [不具合を報告する]
+(https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#report_issue_bug)
+- [質問を投稿する]
+(https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#report_issue_question)
+- [要望を投稿する]
+(https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#report_issue_request)
