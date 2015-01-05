@@ -16,8 +16,7 @@
 - [アニメーションの再生](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#how_to_play)
 - [サンプル](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#sample_program)
 
-### ご注意
-- [制限](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#restriction)
+### [ご注意](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#notice)
 
 ### [お問い合わせ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#inquiry)
 - <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question%2CUnrealEngine4" target="_blank">FAQ</a>
