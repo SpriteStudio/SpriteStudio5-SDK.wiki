@@ -80,7 +80,7 @@ SpriteStudio5フォルダをコピーします。
  - Actorと同様、SsPlayerコンポーネントを追加し、「bDrawMesh」プロパティをオフにします。
  - 具体的なBluePrintからの使用方法については、サンプルプロジェクトを参照して下さい。
 
-## <a name="sample_program">サンプルプログラム
+### <a name="sample_program">サンプルプログラム
 
 - `SpriteStudio5-SDK\samples\Unreal Engine 4`にアタッチ、コールバック、テクスチャ差し替え、HUD等のサンプルプロジェクトが入っていますので参考にしてください。
 - v4.4.3 での動作検証をしています。
