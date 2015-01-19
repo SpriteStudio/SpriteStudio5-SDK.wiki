@@ -55,7 +55,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
   その他の再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/Players/Cocos2d-x/SS5Player.h) のPlayer クラスのコメントをご覧ください。
 
-##サンプルプログラム
+## サンプルプログラム
 
 - SpriteStudio5-SDK\samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
 - v3.2で動作を確認しています。
@@ -89,5 +89,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
   アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。
   すべてチェックを外した状態でアニメーションを作成してください。
 
+- [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
+)
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
