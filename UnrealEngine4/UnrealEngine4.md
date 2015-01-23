@@ -11,6 +11,15 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 - その他のバージョンやプラットフォームで使用する場合は、「ビルド手順.txt」を参照してC++ソースコードのビルドを行って下さい。
 - ソースコードは UE4.4/4.5/4.6 に対応しています。
 
+## <a name="tutorial">チュートリアル
+
+導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
+(※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。)
+
+<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">はじめての方はまずこちらへ  </a>
+
+本プラグインの開発元である<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>のページです。
+
 ## <a name="ready">プラグインの準備
 
 ### <a name="download">取得する
@@ -57,14 +66,6 @@ SpriteStudio5フォルダをコピーします。
 デフォルトでは UE4.4 用の設定になっています。
 
   - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
-
-## <a name="tutorial">チュートリアル
-
-導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
-
-<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">はじめての方はまずこちらへ  </a>
-
-本プラグインの開発元である<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>のページです。
 
 ## <a name="how_to_use">使い方
 
