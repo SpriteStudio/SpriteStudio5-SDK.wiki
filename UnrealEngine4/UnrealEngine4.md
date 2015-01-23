@@ -58,6 +58,14 @@ SpriteStudio5フォルダをコピーします。
 
   - ５．通常のUE4のビルド手順い沿ってビルドして下さい。
 
+## <a name="tutorial">チュートリアル
+
+導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
+
+<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">はじめての方はまずこちらへ  </a>
+
+本プラグインの開発元である[ヒストリア様](http://historia.co.jp/)のページです。
+
 ## <a name="how_to_use">使い方
 
 ### <a name="how_to_import">アニメーションをインポートする
