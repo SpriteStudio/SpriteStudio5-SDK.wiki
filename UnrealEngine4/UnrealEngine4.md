@@ -64,7 +64,7 @@ SpriteStudio5フォルダをコピーします。
 
 <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">はじめての方はまずこちらへ  </a>
 
-本プラグインの開発元である[ヒストリア様](http://historia.co.jp/)のページです。
+本プラグインの開発元である<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>のページです。
 
 ## <a name="how_to_use">使い方
 
