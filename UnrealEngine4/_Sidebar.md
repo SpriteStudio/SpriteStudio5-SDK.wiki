@@ -7,8 +7,7 @@
 - [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CUnrealEngine4&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?q=is%3Aopen+label%3AUnrealEngine4+-label%3Abug+-label%3Aquestion)
 
-### チュートリアル
-- <a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">導入手順、使用方法の解説</a>
+### [チュートリアル](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#tutorial)
 
 ### プラグインの準備
 - [取得](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#download)
