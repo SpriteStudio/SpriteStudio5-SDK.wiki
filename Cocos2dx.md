@@ -95,7 +95,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 
 - Ver.4互換について
   
-  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4の項目にチェックが付いている場合、SS5と描画結果が異なります。  
   すべてチェックを外した状態でアニメーションを作成してください。
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
