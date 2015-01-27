@@ -65,7 +65,7 @@ http://www.glfw.org/
 - anttweakbar
 http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
-ビルド方法について
+SDKのビルド方法について
 -----------------
 本ソースのビルドには以下のライブラリが必要です。
 実行時にも下記DLLが必要な場合がありますので、実行形式と同じフォルダに配置して下さい。
