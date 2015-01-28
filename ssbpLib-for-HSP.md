@@ -32,7 +32,7 @@ DLL内部には32個のアニメプレイヤーを持っており、プレイヤ
 
 pngの表示にArtlet2Dを使用しています。
 
-SS5PlayerDll.dllはVisual Studio Express for Windows Desktopで作成されています。
+SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成されています。
 必要に合わせてDLL側に関数を追加してください。
 
 
@@ -49,7 +49,7 @@ SpriteStudio5-SDK\samples\hspフォルダに格納されています。
 - SS5PlayerDll：HSPから利用するDLLのソース一式です。
 
 ## DLLビルド方法
-SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio Express for Windows Desktopで開きビルドしてください。
+SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio 2013 Express for Windows Desktopで開きビルドしてください。
 
 
 ## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
