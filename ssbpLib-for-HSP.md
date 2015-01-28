@@ -7,6 +7,10 @@ OPTPiX SpriteStudio 5 で作成したアニメーションをHSP（http://hsp.tv
 
 SpriteStudio5-SDK(https://github.com/SpriteStudio/SpriteStudio5-SDK
 )に含まれるSs5Converterを使用してsspjからsspbを作成します。
+
+ [Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+ ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
+
 	
 作成したssbpと画像ファイルをゲームのリソースフォルダに置きSS5PlayerDllを使用して読み込みます。
 SS5PlayerDllからアニメーションのステータスを取得してHSP側で表示を行います。
