@@ -38,9 +38,9 @@ Sprite Studio 5で作成したアニメデータを再生するためのプレ�
 
 ブランチ について
 -----------------
-SpriteStudioSDKにはmasterとdevelopがあり、最新のコードはdevelopにコミットされています。  
+SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新のコードはdevelopにコミットされます。  
 安定版と判断した段階で、developからmasterへマージしてバージョンをつけています。  
-masterに存在する不具合がdevelopで修正されている場合があります。  
+現在のmasterに存在する不具合の修正はdevelopに反映されますので、不具合か判断が難しい場合はdevelopブランチのログを確認してみてください。  
 
 Pull Request について
 -----------------
