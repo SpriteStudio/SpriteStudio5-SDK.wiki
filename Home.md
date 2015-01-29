@@ -36,6 +36,12 @@ Sprite Studio 5で作成したアニメデータを再生するためのプレ�
 
 詳しくはページ右側の目次からご覧いただけます。
 
+ブランチ について
+-----------------
+SpriteStudioSDKにはmasterとdevelopがあり、最新のコードはdevelopにコミットされています。  
+安定版と判断した段階で、developからmasterへマージしてバージョンをつけています。  
+masterに存在する不具合がdevelopで修正されている場合があります。  
+
 Pull Request について
 -----------------
 Pull Request は大歓迎です！  
