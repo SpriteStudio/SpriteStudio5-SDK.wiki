@@ -14,11 +14,11 @@ OPTPiX SpriteStudio 5 で制作したアニメーションデータを Unreal En
 ## <a name="tutorial">チュートリアル
 
 導入手順から、基本的な使い方、Blueprintとコンポーネントのリファレンスまで一通りの情報が下記のリンク先に詳しく書かれています。  
-(※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。)
 
-<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">はじめての方はまずこちらへ  </a>
+<a href="http://historia.co.jp/archives/tag/spritestudio" target="_blank">ヒストリア様のSpriteStudio記事  </a>
 
-本プラグインの開発元である<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>のページです。
+※こちらを一通り見れば後述のプラグインの準備、インポート、使い方については特に読む必要はありません。  
+※<a href="http://historia.co.jp/" target="_blank">ヒストリア様</a>は本プラグインの開発を担当してくださっています。
 
 ## <a name="ready">プラグインの準備
 
