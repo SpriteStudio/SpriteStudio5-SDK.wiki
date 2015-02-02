@@ -1,4 +1,4 @@
-### はじめに
+### SDKの概要
 - [ライセンス](https://github.com/SpriteStudio/SpriteStudio5-SDK/blob/master/LICENSE)
 - [対応しているUE4のバージョン](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4#supported_ue4_version)
 
