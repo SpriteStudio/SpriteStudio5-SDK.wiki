@@ -19,7 +19,6 @@ OPTPiX SpriteStudio 5 SDK
 Sprite Studio 5で作成したアニメデータを再生するためのプレイヤーが同梱されています。
 
 - SS5Player for cocos2d-x：cocos2d-xでアニメの再生を行うためのプレイヤーです。
-- SS5Player for Unreal Engine 4：Unreal Engine 4でのアニメを行うためのプレイヤーです。
 - SS5Player for PlayStationMobile：PlayStationMobileSDKでのアニメを行うためのプレイヤーです。
 - ssbpLib：C++環境でアニメを再生するための汎用ライブラリです。
 - ssbpLib for HSP：HSPでアニメを再生するための拡張プラグインです。
@@ -33,6 +32,12 @@ Sprite Studio 5で作成したアニメデータを再生するためのプレ�
 - HSP＋sspbLibを使用したアニメ再生サンプルプログラム
 
 以上で構成されています。
+
+
+SDKとは別のリポジトリとして次のプレイヤーもございます。  
+- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unityでのアニメ再生を行うためのプレイヤーです。
+- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4でのアニメ再生を行うためのプレイヤーです。
+
 
 詳しくはページ右側の目次からご覧いただけます。
 
