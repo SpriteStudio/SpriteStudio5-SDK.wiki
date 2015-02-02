@@ -19,7 +19,7 @@
 - [ssbpLib](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpLib)
 - [ssbpLib for HSP](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpLib-for-HSP)
 - [for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)
-- [for Unreal Engine 4](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/UnrealEngine4)
+- [for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
