@@ -80,7 +80,7 @@ SSPlayerのアニメーションをフレーム指定して切り替えるには
 
 ```
     // アニメーション停止
-    ssPlayer->stop();
+    ssPlayer->animePause(); // v2系は pause() になります。
 
     // フレームNoでアニメーション手動切り替え
     ssPlayer->setFrameNo( frameNo );
