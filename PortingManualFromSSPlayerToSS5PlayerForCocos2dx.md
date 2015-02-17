@@ -54,8 +54,10 @@ ss::Player* player;
     
     // SSPlayerを生成
     ss::Player* ssPlayer = ss::Player::create();
+
     // ImageList(png名)の読み込み
     ssPlayer->setData("sample");
+
     // "ssae名/アニメーション名"で呼び出し可
     ssPlayer->play("sample/hoge");
     this->addChild(ssPlayer);
@@ -64,7 +66,7 @@ ss::Player* player;
 上記のようにResourceManagerにssbpデータを追加しておけば、
 ssPlayer->setData("sample");
 のようにいつでも呼び出すことができます
-ssPlayer-pPlay("sample");
+ssPlayer->play("sample");
 で簡単にアニメーションの切り替えも行えます。
 
 
@@ -75,8 +77,10 @@ SSPlayerのアニメーションをフレーム指定して切り替えるには
 ```
     // アニメーション停止
     ssPlayer->stop();
+
     // フレームNoでアニメーション手動切り替え
     ssPlayer->setFrameNo( frameNo );
+
     //必要であればフレームの最大数を取得できる
     ssPlayer->getMaxFrame();
 ```
