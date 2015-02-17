@@ -100,3 +100,5 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 )
 
 ## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/Player/cocos2d-x/index.html)
+
+## [SSPlayer(旧バージョン) から移行する方へ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/PortingManualFromSSPlayerToSS5PlayerForCocos2dx)
