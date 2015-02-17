@@ -64,9 +64,13 @@ ss::Player* player;
 ```
 
 上記のようにResourceManagerにssbpデータを追加しておけば、
+
 ssPlayer->setData("sample");
+
 のようにいつでも呼び出すことができます
+
 ssPlayer->play("sample");
+
 で簡単にアニメーションの切り替えも行えます。
 
 
