@@ -12,6 +12,7 @@
 - [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 - [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)
 - [ssbpToXML](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpToXML)
+- [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
 
 ### プレイヤー
 - [for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)
