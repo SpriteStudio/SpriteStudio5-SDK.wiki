@@ -249,8 +249,8 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 #### <a name="target_label">対象を示すラベル
 
-投稿時には下記のうちから該当するラベルを指定してください。
-閲覧時に対象を絞り込むにはIssues ページ左の Labels で指定します。
+投稿時には下記のうちから該当するラベルを指定してください。  
+閲覧時に対象を絞り込むにはIssues ページ左の Labels で指定します。  
 
 - [Cocos2d-x] SS5Player for Cocos2d-x 関連
 - [Converter] Ss5Converter 関連
