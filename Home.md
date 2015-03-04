@@ -243,7 +243,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 - Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
 - MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
 
-<a name="report_issue">不具合のご報告、質問/要望の投稿
+<a name="report_issue">不具合報告、質問/要望の投稿
 -----------------
 1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
