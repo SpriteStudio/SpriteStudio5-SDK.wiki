@@ -26,5 +26,5 @@
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
 - [ssbp のフォーマット](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%90%E3%82%A4%E3%83%8A%E3%83%AA%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%95%E3%82%A9%E3%83%BC%E3%83%9E%E3%83%83%E3%83%88)
 
-### お問い合わせ
+### [お問い合わせ](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#inquiry)
 - [不具合報告/質問、要望の投稿](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#report_issue)
