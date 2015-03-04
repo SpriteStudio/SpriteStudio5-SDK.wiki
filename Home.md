@@ -243,28 +243,60 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 - Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
 - MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
 
-<a name="report_issue">不具合報告、質問/要望の投稿
------------------
-1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
- その際にページ左の Labels で対象を絞り込めます。  
- 各ラベルの意味は以下の通りです。  
- #### 内容
- - [bug] 不具合
- - [question] 質問
- - [improvement] 改善要望
- - [enhancement] 機能追加要望
- - [critical] 致命的なもの
+## <a name="inquiry">お問い合わせ
 
- #### 対象
- - [Cocos2d-x] SS5Player for Cocos2d-x 関連
- - [Converter] Ss5Converter 関連
- - [Viewer] ビューアー関連
- - [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
+### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">FAQ</a>
 
-1. あった場合、何か追加情報がある場合はコメントに書いてください。
+#### 対象を絞り込むには Issues ページ左の Labels を指定します。
 
-1. ない場合、[New Issue]ボタンを押して新規作成して下さい。
- - ページ右の [Add Labels] で該当するラベルを選択して下さい。
+- [Cocos2d-x] SS5Player for Cocos2d-x 関連
+- [Converter] Ss5Converter 関連
+- [Viewer] ビューアー関連
+- [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
+
+### <a name="report_issue_bug">不具合を報告する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+
+1. 同じ内容の報告があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の報告がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で対象のラベルと[bug]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用の SDK または Player のバージョンを記載
+ - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。
+ - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5SDK]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、添付ファイルを暗号化し、パスワードは別途お知らせください。**
+
+### <a name="report_issue_question">質問を投稿する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で対象のラベルと[question]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### <a name="report_issue_request">要望を投稿する
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で対象のラベルと[request]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
