@@ -243,20 +243,20 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 - Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
 - MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
 
-<a name="report_issue">不具合/要望のご報告
+<a name="report_issue">不具合のご報告、質問/要望の投稿
 -----------------
 1. [こちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?state=open)で既に同じ内容のIssueが無いかご確認ください。  
  その際にページ左の Labels で対象を絞り込めます。  
  各ラベルの意味は以下の通りです。  
  #### 内容
  - [bug] 不具合
+ - [question] 質問
  - [improvement] 改善要望
  - [enhancement] 機能追加要望
  - [critical] 致命的なもの
 
  #### 対象
  - [Cocos2d-x] SS5Player for Cocos2d-x 関連
- - [UnrealEngine4] SS5Player for UnrealEngine4 関連
  - [Converter] Ss5Converter 関連
  - [Viewer] ビューアー関連
  - [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
