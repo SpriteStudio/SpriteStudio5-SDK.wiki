@@ -286,7 +286,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 1. 同じ内容の質問がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Add Labels] で対象のラベルと[question]を選択します。
+ - ページ右の [Add Labels] で[対象のラベル](#target_label)と[question]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
@@ -299,7 +299,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 1. 同じ内容の要望がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Add Labels] で対象のラベルと[request]を選択します。
+ - ページ右の [Add Labels] で[対象のラベル](#target_label)と[request]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
  - [Submit new issue] を押して完了です。
