@@ -247,7 +247,10 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 ### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">FAQ</a>
 
-#### 対象を絞り込むには Issues ページ左の Labels を指定します。
+#### <a name="target_label">対象を示すラベル
+
+投稿時には下記のうちから該当するラベルを指定してください。
+閲覧時に対象を絞り込むにはIssues ページ左の Labels で指定します。
 
 - [Cocos2d-x] SS5Player for Cocos2d-x 関連
 - [Converter] Ss5Converter 関連
@@ -262,7 +265,7 @@ Mac標準ではwgetができないため、これも先にbrewで導入下さい
 
 1. 同じ内容の報告がない場合
  - [New Issue]ボタンを押して新規作成します。
- - ページ右の [Add Labels] で対象のラベルと[bug]を選択します。
+ - ページ右の [Add Labels] で[対象のラベル](#target_label)と[bug]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
   - 同じ欄に、ご利用の SDK または Player のバージョンを記載
