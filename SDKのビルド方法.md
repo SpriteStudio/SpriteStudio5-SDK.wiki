@@ -10,68 +10,68 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
 
 - Windows/MacOSX共通  
-CMake - http://www.cmake.org/　
-2.8.11でビルドを確認済み  
+  CMake - http://www.cmake.org/　
+  2.8.11でビルドを確認済み  
 
 - Windows  
- - VisualStudioのインストール  
-ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673  
-Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。  
-Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。  
+  - VisualStudioのインストール  
+    ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673  
+    Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。  
+    Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。  
 
 - CMakeの導入  
-ダウンロードサイト：http://www.cmake.org/  
-CMakeのリンクをクリック。  
-ダウンロードのリンク画像をクリックするとダウンロードが始まります。  
+  ダウンロードサイト：http://www.cmake.org/  
+  CMakeのリンクをクリック。  
+  ダウンロードのリンク画像をクリックするとダウンロードが始まります。  
 
 - プロジェクトファイルの作成  
-フォルダの作成  
-SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。  
-SpriteStudio5-SDK\Build\project フォルダを作成します。  
-SpriteStudio5-SDK\Build\program フォルダを作成します。  
+  フォルダの作成  
+  SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。  
+  SpriteStudio5-SDK\Build\project フォルダを作成します。  
+  SpriteStudio5-SDK\Build\program フォルダを作成します。  
 
   - Cmake(cmake-gui)を実行  
-Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。  
-Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。  
+    Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。  
+    Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。  
 
   - configureボタンを押す。  
-visual studioのバージョンを選択する画面が表示されるので、  
-Visual Studio 11 2012  
-Use default native compilers  
-を選択し、Finishボタンを押します。  
+    visual studioのバージョンを選択する画面が表示されるので、  
+    Visual Studio 11 2012  
+    Use default native compilers  
+    を選択し、Finishボタンを押します。  
 
   - 画面中央に赤字で表示される項目の変更  
-CMAKE_INSTALL_PREFIX　の Valueをクリックし、  
-SpriteStudio5-SDK\Build\program  
-を設定しconfigureボタンを押します。  
+    CMAKE_INSTALL_PREFIX　の Valueをクリックし、  
+    SpriteStudio5-SDK\Build\program  
+    を設定しconfigureボタンを押します。  
 
   - 赤で表示される項目がなくなったら、Generateボタンを押します。  
-SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
+    SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
 
 - ライブラリのインストール  
   - Python  
-   ダウンロードサイト：http://www.python.jp/  
-   動作確認バージョン：Python 2.7.8  
-   Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。  
-   ディフォルトではC:\Python27にインストールが行われます。  
+    ダウンロードサイト：http://www.python.jp/  
+    動作確認バージョン：Python 2.7.8  
+    Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。  
+    ディフォルトではC:\Python27にインストールが行われます。  
 
   - Boost C++ Libraries  
-ダウンロードサイト：http://www.boost.org/  
-動作確認バージョン：1.56.0  
-boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
-VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）  
+    ダウンロードサイト：http://www.boost.org/  
+    動作確認バージョン：1.56.0  
+    boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
+    VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）  
 
- - コマンドプロンプトで次のコマンドを実行します。
- - cd (解凍したディレクトリ)
- - bootstrap.bat
+  - コマンドプロンプトで次のコマンドを実行します。  
+    cd (解凍したディレクトリ)  
+    bootstrap.bat  
 
- - b2.exe、bjam.exeが作成されます。
- - ここではC:\boost\フォルダにインストールします。
- - Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。
+   b2.exe、bjam.exeが作成されます。  
+   ここではC:\boost\フォルダにインストールします。  
+   Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。  
 
- - 続けて次のコマンドを実行します。
- - b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\
- - msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。
+   続けて次のコマンドを実行します。  
+   b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\  
+   msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。  
 
 ####　glew
  - ダウンロードサイト：http://glew.sourceforge.net/
