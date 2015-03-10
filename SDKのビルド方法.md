@@ -151,4 +151,4 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
 # ビルド確認環境
 Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2013 for Windows Desktop  
-MacOSX 10.9.5 XCode Version 4.6.3 (4H1503)  
+MacOSX 10.9.5 XCode Version 6.1.1  
