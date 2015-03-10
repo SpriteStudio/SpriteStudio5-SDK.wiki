@@ -24,42 +24,42 @@ Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできな
 CMakeのリンクをクリック。  
 ダウンロードのリンク画像をクリックするとダウンロードが始まります。  
 
-####　プロジェクトファイルの作成
- - フォルダの作成
- - SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。
- - SpriteStudio5-SDK\Build\project フォルダを作成します。
- - SpriteStudio5-SDK\Build\program フォルダを作成します。
+- プロジェクトファイルの作成  
+フォルダの作成  
+SpriteStudio5-SDKはチェックアウトしたSDKフォルダのパスになります。  
+SpriteStudio5-SDK\Build\project フォルダを作成します。  
+SpriteStudio5-SDK\Build\program フォルダを作成します。  
 
-####　Cmake(cmake-gui)を実行
- - Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。
- - Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。
+  - Cmake(cmake-gui)を実行  
+Where is the source code:　に　SpriteStudio5-SDK\Build を設定します。  
+Where to build the binaries: に　SpriteStudio5-SDK\Build\project を設定します。  
 
-####　configureボタンを押す。
- - visual studioのバージョンを選択する画面が表示されるので、
- - Visual Studio 11 2012
- - Use default native compilers
- - を選択し、Finishボタンを押します。
+  - configureボタンを押す。  
+visual studioのバージョンを選択する画面が表示されるので、  
+Visual Studio 11 2012  
+Use default native compilers  
+を選択し、Finishボタンを押します。  
 
-####　画面中央に赤字で表示される項目の変更
- - CMAKE_INSTALL_PREFIX　の Valueをクリックし、
- - SpriteStudio5-SDK\Build\program
- - を設定しconfigureボタンを押します。
+  - 画面中央に赤字で表示される項目の変更  
+CMAKE_INSTALL_PREFIX　の Valueをクリックし、  
+SpriteStudio5-SDK\Build\program  
+を設定しconfigureボタンを押します。  
 
- - 赤で表示される項目がなくなったら、Generateボタンを押します。
- - SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。
+  - 赤で表示される項目がなくなったら、Generateボタンを押します。  
+SpriteStudio5-SDK\Build\projectフォルダににVisual Studioのソリューションファイルが作成されます。  
 
-####　ライブラリのインストール
- - Python
- - ダウンロードサイト：http://www.python.jp/
- - 動作確認バージョン：Python 2.7.8
- - Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。
- - ディフォルトではC:\Python27にインストールが行われます。
+- ライブラリのインストール  
+  - Python  
+   ダウンロードサイト：http://www.python.jp/  
+   動作確認バージョン：Python 2.7.8  
+   Windows x86 MSI Installer (2.7.8)をクリックして　python-2.7.8.msi　をダウンロードします。  
+   ディフォルトではC:\Python27にインストールが行われます。  
 
-####　Boost C++ Libraries
- - ダウンロードサイト：http://www.boost.org/
- - 動作確認バージョン：1.56.0
- - boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。
- - VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）
+  - Boost C++ Libraries  
+ダウンロードサイト：http://www.boost.org/  
+動作確認バージョン：1.56.0  
+boost_1_56_0.zipをダウンロードし、zipファイルを解凍後、適当なフォルダに移動します。  
+VS2012 の開発者コマンド プロンプトを起動します。資料（http://msdn.microsoft.com/ja-jp/library/ms229859(v=vs.110).aspx）  
 
  - コマンドプロンプトで次のコマンドを実行します。
  - cd (解凍したディレクトリ)
