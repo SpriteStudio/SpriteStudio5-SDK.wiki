@@ -64,14 +64,14 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   - コマンドプロンプトで次のコマンドを実行します。  
     cd (解凍したディレクトリ)  
     bootstrap.bat  
-
-   b2.exe、bjam.exeが作成されます。  
-   ここではC:\boost\フォルダにインストールします。  
-   Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。  
-
-   続けて次のコマンドを実行します。  
-   b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\  
-   msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。  
+　
+    b2.exe、bjam.exeが作成されます。  
+    ここではC:\boost\フォルダにインストールします。  
+    Program Filesのような管理者権限が必要なフォルダは権限がないとインストールに失敗するので避けたほうがよいでしょう。  
+　
+    続けて次のコマンドを実行します。  
+    b2.exe install -j2 toolset=msvc-11.0 --prefix=C:\boost\  
+    msvc-11.0　が　VisualStudio2012用ライブラリ作成の設定になります。  
 
 ####　glew
  - ダウンロードサイト：http://glew.sourceforge.net/
