@@ -15,9 +15,8 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
 # Windows  
 - VisualStudioのインストール  
-  ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673  
-  Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。  
-  Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。  
+  ダウンロードサイト：https://www.visualstudio.com/ja-jp/products/visual-studio-express-vs.aspx  
+  Microsoft Visual Studio Express 2013 for Windows Desktop  
 
 - CMakeの導入  
   ダウンロードサイト：http://www.cmake.org/  
@@ -99,7 +98,9 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
 - ソリューションのビルド  
   ライブラリパスの設定  
-  ソリューションを開き、ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。  
+  ソリューションを開くとプロジェクトのバージョンアップを行うかが表示されますが、そのままのバージョン（1012用）で使用してください。  
+  ソリューションエクスプローラーから次のプロジェクトのプロパティを開き設定を変更します。 
+  
   scriptbase_converter  
   viewer_sample_gl  
 　  
@@ -125,7 +126,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
 
 # MacOSX
-- glfw3	
+- glfw3	 
   http://www.glfw.org/  
   http://www.glfw.org/download.html  
 
@@ -149,5 +150,5 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   Mac標準ではwgetができないため、これも先にbrewで導入下さい。  
 
 # ビルド確認環境
-Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
-MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
+Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2013 for Windows Desktop  
+MacOSX 10.9.5 XCode Version 4.6.3 (4H1503)  
