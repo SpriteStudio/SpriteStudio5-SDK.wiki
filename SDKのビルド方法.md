@@ -125,37 +125,29 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
 
 # MacOSX
----
 - glfw3	
-http://www.glfw.org/
+  http://www.glfw.org/  
+  http://www.glfw.org/download.html  
 
-http://www.glfw.org/download.html
+  downloadページでSource archiveからソースをダウンロードして下さい。  
+  cmake用のCmakeListがありますので、cmakeを実行してxcodeもしくはgcc用のmakeファイルを作成してください。  
+  その後、xcodeであれば、ALLBUILD、Installのプロジェクトを実行してください。  
 
-downloadページでSource archiveからソースをダウンロードして下さい。
-cmake用のCmakeListがありますので、cmakeを実行してxcodeもしくは
-gcc用のmakeファイルを作成してください。
-その後、xcodeであれば、ALLBUILD、Installのプロジェクトを実行してください。
+  gccの場合は、make installを実行ください。  
+  MacOS Lion以降では、makeを実行するためには、  
+  ”Command Line Tools for Xcode”を導入する必要があります。  
 
-gccの場合は、make installを実行ください。
-MacOS Lion以降では、makeを実行するためには、
-”Command Line Tools for Xcode”を導入する必要があります。
+  導入は、XCodeの[Preference] - [Downloads] - [Components] から導入可能です。  
 
-導入は、XCodeの[Preference] - [Downloads] - [Components] から導入可能です。
+  Installが実行されると、/usr/local/lib /usr/local/includeへコピーがおこなわれます。  
 
-Installが実行されると、/usr/local/lib /usr/local/includeへコピーがおこなわれます。
+- anttweakbar  
+  Macでは、Brewを使うのが手っ取り早いです。  
+  下記リポジトリに導入方法がありますのでご参照ください。  
+  https://github.com/davidcox/AntTweakBar  
+　  
+  Mac標準ではwgetができないため、これも先にbrewで導入下さい。  
 
-- anttweakbar
-
-Macでは、Brewを使うのが手っ取り早いです。
-	下記リポジトリに導入方法がありますのでご参照ください。
-
-https://github.com/davidcox/AntTweakBar
-
-Mac標準ではwgetができないため、これも先にbrewで導入下さい。
-
-
-ビルド確認環境
-------------
-
-- Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
-- MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
+# ビルド確認環境
+Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2012 for Windows Desktop
+MacOSX 10.8.4 XCode Version 4.6.3 (4H1503)
