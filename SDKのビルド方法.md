@@ -13,11 +13,11 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   CMake - http://www.cmake.org/　
   2.8.11でビルドを確認済み  
 
-- Windows  
-  - VisualStudioのインストール  
-    ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673  
-    Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。  
-    Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。  
+# Windows  
+- VisualStudioのインストール  
+  ダウンロードサイト：http://www.microsoft.com/ja-jp/download/confirmation.aspx?id=34673  
+  Microsoft Visual Studio Express 2012 for Windows Desktopを使用します。  
+  Microsoft Visual Studio Express 2013 for Windows Desktopではビルドできないのでご注意ください。  
 
 - CMakeの導入  
   ダウンロードサイト：http://www.cmake.org/  
@@ -117,14 +117,14 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   ALL_BUILDプロジェクトのビルドを行う。  
   scriptbase_converter は　python27_d.lib　が存在しないためデバッグでのビルドができません。  
   viewer_sample_gl は　glfw3d.lib　が存在しないためデバッグでのビルドができません。  
-	
-####　実行
- - SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成されます。
- - SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成されます。
- - scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。
- - viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。
 
-MacOSX
+- 実行  
+  SpriteStudio5-SDK\Build\project\Debugフォルダにデバッグ版の実行ファイルが作成されます。  
+  SpriteStudio5-SDK\Build\project\Releaseフォルダにリリース版の実行ファイルが作成されます。  
+  scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。  
+  viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
+
+# MacOSX
 ---
 - glfw3	
 http://www.glfw.org/
