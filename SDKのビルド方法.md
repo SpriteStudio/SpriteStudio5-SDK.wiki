@@ -10,7 +10,8 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 
 
 - Windows/MacOSX共通  
-  CMake - http://www.cmake.org/  
+  CMake  
+  http://www.cmake.org/  
   2.8.11でビルドを確認済み  
 
 # Windows  
