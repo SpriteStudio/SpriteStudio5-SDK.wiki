@@ -27,6 +27,9 @@
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
+## SDKのビルド方法について
+[SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
+
 # <a name="players">SpriteStudio 5 Players  
 ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
 目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
@@ -43,38 +46,32 @@ SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新�
 安定版と判断した段階で、developからmasterへマージしてバージョンをつけています。  
 現在のmasterに存在する不具合の修正はdevelopに反映されますので、不具合か判断が難しい場合はdevelopブランチのログを確認してみてください。  
 
-Pull Request について
------------------
+## Pull Request について
 Pull Request は大歓迎です！  
 リクエスト送信前にIssue化しておく必要はありません。  
-変更内容はコミット時のコメントに記入していただければ十分です。
+変更内容はコミット時のコメントに記入していただければ十分です。  
 
-使用しているオープンソースライブラリについて
-----------------
-このサンプル、SDKでは以下のライブラリを使用しています。
-各ライブラリのライセンス等につきましては、下記ページよりご確認ください。
+## 使用しているオープンソースライブラリについて  
+このサンプル、SDKでは以下のライブラリを使用しています。  
+各ライブラリのライセンス等につきましては、下記ページよりご確認ください。  
 
-ローダー部分
-- TinyXML2
-http://www.grinninglizard.com/tinyxml/
-- Babel
-http://tricklib.com/cxx/ex/babel/
-
-レンダラー
-- OpenGL 
-http://www.opengl.org/
-- glew ( WIndows )
-http://glew.sourceforge.net/
-
-サンプルのGUI部分
-- glfw3 
-http://www.glfw.org/
-- anttweakbar
-http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
-
-SDKのビルド方法について
------------------
-[SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
+ローダー部分  
+- TinyXML2  
+http://www.grinninglizard.com/tinyxml/  
+- Babel  
+http://tricklib.com/cxx/ex/babel/  
+  
+レンダラー  
+- OpenGL  
+http://www.opengl.org/  
+- glew ( WIndows )  
+http://glew.sourceforge.net/  
+  
+サンプルのGUI部分  
+- glfw3   
+http://www.glfw.org/  
+- anttweakbar  
+http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download  
 
 
 ## <a name="inquiry">お問い合わせ
