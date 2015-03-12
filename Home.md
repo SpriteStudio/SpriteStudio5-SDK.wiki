@@ -9,13 +9,12 @@
 ## <a name="abut">概要  
 本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
 
-- ライブラリ 
- - sspjLib：SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。  
+- ライブラリ :SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。
   - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール  
   - アニメータ：座標変換、補間計算などを行うアニメーションモジュール  
   - ドローワー：OpenGL を利用した描画モジュール  ※[DirectX 版は現在対応中です](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues/2)  
 
-- ツール
+- ツール：ライブラリを使用して作成されたツールです。
  - ビューアー：Windows/Mac 用ビューアーサンプル
  - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
 
