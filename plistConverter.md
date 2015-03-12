@@ -44,7 +44,3 @@ plistConverter は OPTPiX SpriteStudio 5 のスプライトシート機能で出
 
 ## ビルド方法
 Visual Studio Express 2013 for Windows DesktopでplistConverter_src.zipないのplistConverter.slnを開きビルドしてください。
-
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Converter%2Cbug&page=1&state=open)
-
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Converter&page=1&state=open)
