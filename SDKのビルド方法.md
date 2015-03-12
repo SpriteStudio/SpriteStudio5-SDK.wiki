@@ -14,7 +14,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   http://www.cmake.org/  
   2.8.11でビルドを確認済み  
 
-# Windows  
+## Windows  
 - VisualStudioのインストール  
   ダウンロードサイト：https://www.visualstudio.com/ja-jp/products/visual-studio-express-vs.aspx  
   Microsoft Visual Studio Express 2013 for Windows Desktop  
@@ -126,7 +126,7 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
   scriptbase_converter.exe　の実行には同じフォルダに　AntTweakBar.dll　をコピーする必要があります。  
   viewer_sample_gl.exe　の実行には同じフォルダに　AntTweakBar.dll、glew32.dll　をコピーする必要があります。  
 
-# MacOSX
+## MacOSX
 - glfw3	 
   http://www.glfw.org/  
   http://www.glfw.org/download.html  
@@ -150,6 +150,6 @@ viewer_sampleでは本体ソースコードのcmake実行よりも先に下記Op
 　  
   Mac標準ではwgetができないため、これも先にbrewで導入下さい。  
 
-# ビルド確認環境
+## ビルド確認環境
 Windows8.1 Pro 64bit　Microsoft Visual Studio Express 2013 for Windows Desktop  
 MacOSX 10.9.5 XCode Version 6.1.1  
