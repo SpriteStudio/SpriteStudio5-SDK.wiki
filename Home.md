@@ -20,8 +20,7 @@
  - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
 
 本SDKの想定している用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
-ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。  
-下にあります[SpriteStudio Players](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#players)を参照してください。
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。[SpriteStudio Players](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#players)を参照してください。
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
