@@ -7,13 +7,6 @@
 - [ビルド方法](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)
 - [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html)
 
-### ツール
-- [SS5ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)
-- [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
-- [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)
-- [ssbpToXML](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpToXML)
-- [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
-
 ### SpriteStudio 5 Players
 - [for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x)
 - [for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)
@@ -21,6 +14,13 @@
 - [for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)
 - [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)
 - [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)
+
+### SpriteStudio 5 Tools
+- [SS5ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)
+- [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
+- [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)
+- [ssbpToXML](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpToXML)
+- [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
