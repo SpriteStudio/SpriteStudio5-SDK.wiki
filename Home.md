@@ -19,7 +19,7 @@
  - ビューアー：Windows/Mac 用ビューアーサンプル
  - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
 
-- 想定している用途
+- 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
 ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。[SpriteStudio Players](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#players)を参照してください。
 
