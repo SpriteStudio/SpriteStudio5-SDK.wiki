@@ -107,7 +107,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
  - ページ右の [Add Labels] で[対象のラベル](#target_label)と[bug]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
-  - 同じ欄に、ご利用の SDK または Player のバージョンを記載
+  - 同じ欄に、ご利用の SDK のバージョンを記載
  - [Submit new issue] を押して完了です。
 
 1. 再現データの添付が必要な場合
