@@ -91,7 +91,6 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 投稿時には下記のうちから該当するラベルを指定してください。  
 閲覧時に対象を絞り込むにはIssues ページ左の Labels で指定します。  
 
-- [Cocos2d-x] SS5Player for Cocos2d-x 関連
 - [Converter] Ss5Converter 関連
 - [Viewer] ビューアー関連
 - [Library] その他、ローダー、アニメーター、ドローワーなどSDKのモジュール全般
