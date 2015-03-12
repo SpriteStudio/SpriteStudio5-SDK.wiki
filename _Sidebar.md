@@ -14,13 +14,13 @@
 - [ssbpToXML](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpToXML)
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
 
-### プレイヤー
-- [for Cocos2d-x](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/Cocos2dx)
-- [for PlayStationMobile](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SS5Player for PlayStationMobile)
-- [ssbpLib](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpLib)
-- [ssbpLib for HSP](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/ssbpLib-for-HSP)
+### SpriteStudio 5 Players
+- [for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x)
 - [for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)
 - [for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)
+- [for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)
+- [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)
+- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
