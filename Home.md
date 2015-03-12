@@ -76,7 +76,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 プレイヤープログラムで利用するためのコンバータやSpriteStudio 5のプロジェクトを自動的に作成するようなサポートツールを公開しています。
 - [SS5ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)：sspjを読み込みアニメーションを確認できるビューアです。  
 - [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)：汎用バイナリフォーマットssbpを作成するコンバータです。  
-- [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)：スプライトシート機能で出力されたセル情報(plist)をxml形式に変換するコンバータです。  
+- [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)：スプライトシート機能で作成したセル情報(plist)をxmlに変換するコンバータです。  
 - [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)：ssbpをC#等で使用しやすいxmlに変換するコンバータです。  
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)：PSDファイルからsspj,ssce,ssaeを自動で作成するコンバータです。  
 - [TexturePacker To SS](https://github.com/SpriteStudio/TexturePackerToSS/wiki)：TexturePacker のアトラスを ssce 形式に変換するTexturePacker用のエクスポータです。
