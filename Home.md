@@ -27,7 +27,7 @@
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
-# <a name="players">SpriteStudio Players  
+# <a name="players">SpriteStudio 5 Players  
 ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
 目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
 - [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
