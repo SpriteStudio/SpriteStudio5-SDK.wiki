@@ -34,7 +34,7 @@
 - [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
 - [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
 - [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
-- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：SS5PlayerForPlayStationMobileUnity用プレイヤープログラムです。  
+- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：PlayStationMobileUnity用プレイヤープログラムです。  
 - [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：C++でのアニメ再生を行うための汎用ライブラリです。
 - [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki)：HSPUnity用プレイヤープラグインです。
 
