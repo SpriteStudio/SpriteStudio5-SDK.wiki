@@ -6,7 +6,7 @@
 
 ==============================================================================
 
-## <a name="abut">概要  
+# <a name="abut">概要  
 本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
 
 - ライブラリ 
@@ -27,31 +27,20 @@
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
-## SDKのビルド方法について
+# SDKのビルド方法について
 [SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
 
-# <a name="players">SpriteStudio 5 Players  
-ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
-目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
-- [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
-- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
-- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
-- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：PlayStationMobileUnity用プレイヤープログラムです。  
-- [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：アニメ再生を行うための汎用C++ライブラリです。
-- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)：HSP用プレイヤープラグインです。
-
-ブランチ について
------------------
+# ブランチ について
 SpriteStudioSDKにはmasterとdevelopがあり、プレイヤーを含む最新のコードはdevelopにコミットされます。  
 安定版と判断した段階で、developからmasterへマージしてバージョンをつけています。  
 現在のmasterに存在する不具合の修正はdevelopに反映されますので、不具合か判断が難しい場合はdevelopブランチのログを確認してみてください。  
 
-## Pull Request について
+# Pull Request について  
 Pull Request は大歓迎です！  
 リクエスト送信前にIssue化しておく必要はありません。  
 変更内容はコミット時のコメントに記入していただければ十分です。  
 
-## 使用しているオープンソースライブラリについて  
+# 使用しているオープンソースライブラリについて  
 このサンプル、SDKでは以下のライブラリを使用しています。  
 各ライブラリのライセンス等につきましては、下記ページよりご確認ください。  
 
@@ -72,6 +61,16 @@ http://glew.sourceforge.net/
 http://www.glfw.org/  
 - anttweakbar  
 http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download  
+
+# <a name="players">SpriteStudio 5 Players  
+ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
+目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
+- [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
+- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
+- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
+- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：PlayStationMobileUnity用プレイヤープログラムです。  
+- [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：アニメ再生を行うための汎用C++ライブラリです。
+- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)：HSP用プレイヤープラグインです。
 
 
 ## <a name="inquiry">お問い合わせ
