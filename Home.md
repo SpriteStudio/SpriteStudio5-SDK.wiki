@@ -6,39 +6,28 @@
 
 ==============================================================================
 
-概要
------------------
-本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータをユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
+## <a name="abut">概要  
+本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
 
-- ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール
-- アニメータ：座標変換、補間計算などを行うアニメーションモジュール
-- ドローワー：OpenGL を利用した描画モジュール
- - ※[DirectX 版は現在対応中です](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues/2)
+- ライブラリ 
+ - sspjLib：SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。  
+  - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール  
+  - アニメータ：座標変換、補間計算などを行うアニメーションモジュール  
+  - ドローワー：OpenGL を利用した描画モジュール  
+   - ※[DirectX 版は現在対応中です](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues/2)  
 
-上記モジュールを利用した下記のツールも同梱しています。
+-ツール
+ - ビューアー：Windows/Mac 用ビューアーサンプル
+ - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
 
-- ビューアー：Windows/Mac 用ビューアーサンプル
-- コンバータ：SpriteStudio 5 形式のファイルから汎用バイナリファイルssbpへ変換します。
-- PlayStationMobile：PlayStationMobile SDK で使用しやすいxml形式に変換するコンバータです。
+- 免責事項  
+本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
+何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
+ご利用いただきますようお願い致します。  
 
-Sprite Studio 5で作成したアニメデータを再生するためのプレイヤーが同梱されています。
-
-- SS5Player for cocos2d-x：cocos2d-xでアニメの再生を行うためのプレイヤーです。
-- SS5Player for PlayStationMobile：PlayStationMobileSDKでのアニメを行うためのプレイヤーです。
-- ssbpLib：C++環境でアニメを再生するための汎用ライブラリです。
-- ssbpLib for HSP：HSPでアニメを再生するための拡張プラグインです。
-
-プレイヤーを使用したサンプルプログラムが含まれています。
-
-- cocos2d-xでのアニメ再生サンプルプログラム
-- PlayStationMobile SDKでのアニメ再生サンプルプログラム
-- DXライブラリ＋sspbLibを使用したアニメ再生サンプルプログラム
-- HSP＋sspbLibを使用したアニメ再生サンプルプログラム
-
-以上で構成されています。
-
-
-SDKとは別のリポジトリとして次のプレイヤーもございます。  
+# SpriteStudio Players
+本SDKはsspjにゲームやアプリで使用するためのプレイヤープログラムを提供しています。
+  
 - [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unityでのアニメ再生を行うためのプレイヤーです。
 - [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4でのアニメ再生を行うためのプレイヤーです。
 
