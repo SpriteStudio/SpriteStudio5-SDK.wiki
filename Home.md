@@ -19,19 +19,24 @@
  - ビューアー：Windows/Mac 用ビューアーサンプル
  - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
 
+本SDKの想定している用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。  
+下にあります[SpriteStudio Players](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#players)を参照してください。
+
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
-# SpriteStudio Players
-本SDKはsspjにゲームやアプリで使用するためのプレイヤープログラムを提供しています。
-  
-- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unityでのアニメ再生を行うためのプレイヤーです。
-- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4でのアニメ再生を行うためのプレイヤーです。
-
-
-詳しくはページ右側の目次からご覧いただけます。
+# <a name="players">SpriteStudio Players  
+ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
+目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
+- [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
+- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
+- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
+- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：SS5PlayerForPlayStationMobileUnity用プレイヤープログラムです。  
+- [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：C++でのアニメ再生を行うための汎用ライブラリです。
+- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki)：HSPUnity用プレイヤープラグインです。
 
 ブランチ について
 -----------------
