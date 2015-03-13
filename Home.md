@@ -86,8 +86,9 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [FlashToSS](https://github.com/SpriteStudio/FlashToSS/wiki)：FlashのデータからSpriteStudio 5のデータを作成するコンバータです。  
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
-ご厚意で提供していただいたプログラムを公開しています。  
+ご好意で提供していただいたプログラムを公開しています。  
 - [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションファイルするコンバータです。  
+- [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)：sspjを読み込みDirectXで表示するサンプルプログラムです。
 
 ## <a name="inquiry">お問い合わせ
 
