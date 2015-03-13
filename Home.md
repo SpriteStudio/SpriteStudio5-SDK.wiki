@@ -87,7 +87,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
 ご好意で提供していただいたプログラムを公開しています。  
-- [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションファイルするコンバータです。  
+- [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションにするコンバータです。  
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)：sspjを読み込みDirectXで表示するサンプルプログラムです。
 
 ## <a name="inquiry">お問い合わせ
