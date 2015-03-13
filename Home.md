@@ -75,7 +75,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：アニメ再生を行うための汎用C++ライブラリです。
 - [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)：HSP用プレイヤープラグインです。
 
-## <a name="players">SpriteStudio 5 Tools  
+## <a name="tools">SpriteStudio 5 Tools  
 プレイヤープログラムで利用するためのコンバータやSpriteStudio 5のプロジェクトを自動的に作成するようなサポートツールを公開しています。
 - [SS5ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)：sspjを読み込みアニメーションを確認できるビューアです。  
 - [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)：汎用バイナリフォーマットssbpを作成するコンバータです。  
@@ -84,6 +84,10 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)：PSDファイルからsspj,ssce,ssaeを自動で作成するコンバータです。  
 - [TexturePacker To SS](https://github.com/SpriteStudio/TexturePackerToSS/wiki)：TexturePacker のアトラスを ssce 形式に変換するTexturePacker用のエクスポータです。
 - [FlashToSS](https://github.com/SpriteStudio/FlashToSS/wiki)：FlashのデータからSpriteStudio 5のデータを作成するコンバータです。  
+
+## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
+ご厚意で提供していただいたプログラムを公開しています。  
+- [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションファイルするコンバータです。  
 
 ## <a name="inquiry">お問い合わせ
 
