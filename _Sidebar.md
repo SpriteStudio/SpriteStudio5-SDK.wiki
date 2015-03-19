@@ -24,7 +24,7 @@
 - [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
 
-### SpriteStudio 5 3rdParties
+### SpriteStudio 5 3rdpartys
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
 
 
