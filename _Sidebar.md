@@ -26,6 +26,7 @@
 
 ### SpriteStudio 5 3rdPartys
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
+- [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)
 
 
 ### その他
