@@ -136,7 +136,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
