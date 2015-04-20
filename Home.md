@@ -1,6 +1,6 @@
 ==============================================================================
 
-# OPTPiX SpriteStudio 5 SDK v1.4.2
+# OPTPiX SpriteStudio 5 SDK v1.4.3
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
