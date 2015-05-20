@@ -23,6 +23,9 @@
 - [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)
 - [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)
+- [SsOptionTool](https://github.com/SpriteStudio/SsOptionTool)
+- [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)
+- [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)
 
 ### SpriteStudio 5 3rdPartys
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
