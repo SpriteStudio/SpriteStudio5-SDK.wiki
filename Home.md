@@ -84,6 +84,9 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)：PSDファイルからsspj,ssce,ssaeを自動で作成するコンバータです。  
 - [TexturePacker To SS](https://github.com/SpriteStudio/TexturePackerToSS/wiki)：TexturePacker のアトラスを ssce 形式に変換するTexturePacker用のエクスポータです。
 - [FlashToSS](https://github.com/SpriteStudio/FlashToSS/wiki)：FlashのデータからSpriteStudio 5のデータを作成するコンバータです。  
+- [SsOptionTool](https://github.com/SpriteStudio/SsOptionTool)：SpriteStudioの環境設定ファイルを管理するツールです。
+- [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)：複数のプロジェクトで使用されているssceを1枚に統合するツールです。
+- [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)：連番画像ファイルからSpriteStudioのアニメーションデータを作成するツールです。
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
 ご好意で提供していただいたプログラムを公開しています。  
