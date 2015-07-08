@@ -34,6 +34,8 @@ SpriteStudio 5 SDK v1.4.5では現在公開しておりますSS5Playerでは未�
   
 SpriteStudio5.5のアニメデータをSSSDK v1.4.4のSs5Converterを使用してssbpファイルを作成した場合、エフェクト機能を使用するとプレイヤーの実装によって挙動が変わる可能性があります。  
 事故を防ぐためにもSs5Converterを更新していただきますようにお願いいたします。
+  
+エフェクト機能についてはSS5PforCocos2d-xが対応した時点でSs5Converterを更新する予定です。  
 
 
 ## SDKのビルド方法について
