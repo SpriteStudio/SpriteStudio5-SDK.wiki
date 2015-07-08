@@ -1,6 +1,6 @@
 ==============================================================================
 
-# OPTPiX SpriteStudio 5 SDK v1.4.4
+# OPTPiX SpriteStudio 5 SDK v1.4.5
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -92,6 +92,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 ご好意で提供していただいたプログラムを公開しています。  
 - [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションにするコンバータです。  
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)：sspjを読み込みDirectXで表示するサンプルプログラムです。
+- [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)：sspjをUnityのUGUIアセット形式でアニメーションさせるプレイヤーです。  
 
 ## <a name="inquiry">お問い合わせ
 
