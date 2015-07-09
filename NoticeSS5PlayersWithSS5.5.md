@@ -9,7 +9,7 @@
 各種SS5PlayerのSS5.5対応状況と今後のアップデート方針について下記のリンクを参照していただき、アプリケーションで使用しているSS5Playerプログラムの更新をお願いいたします。  
 
 ## 各種SS5Playerへのリンク
-ご使用になっているSS5Playerを情報を参照してください。  
+ご使用になっているSS5Playerの情報を参照してください。  
 - [SpriteStudio 5 SDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)  
 sspj,ssce,ssaeを解析するためのライブラリ群。ssbpを作成するSs5Converterが含まれます。  
 - [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)  
@@ -20,9 +20,3 @@ Unity用プレイヤープログラムです。
 Unreal Engine 4用プレイヤープログラムです。  
 - [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)  
 アニメ再生を行うための汎用C++ライブラリです。SSSDKに含まれるSs5Converterが必要になります。
-
-
-
-
-
-
