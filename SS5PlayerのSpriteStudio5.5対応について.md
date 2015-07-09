@@ -8,13 +8,11 @@
 各種SS5PlayerのSS5.5対応状況と今後のアップデート方針について下記のリンクを参照していただき、SS5Playerプログラムの更新をお願いいたします。  
 
 ## 各種SS5Playerへのリンク
-ご使用になっている
+ご使用になっているSS5Playerを情報を参照してください。  
 - [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
 - [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
 - [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
-- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：PlayStationMobileUnity用プレイヤープログラムです。  
 - [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：アニメ再生を行うための汎用C++ライブラリです。
-- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)：HSP用プレイヤープラグインです。
 
 
 
