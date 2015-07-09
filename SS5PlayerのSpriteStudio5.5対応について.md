@@ -10,6 +10,7 @@
 
 ## 各種SS5Playerへのリンク
 ご使用になっているSS5Playerを情報を参照してください。  
+- [SpriteStudio 5 SDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)：sspj,ssce,ssaeを解析するためのライブラリ群。ssbpへのコンバータが含まれます。  
 - [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
 - [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
 - [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
