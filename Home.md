@@ -96,6 +96,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [SsOptionTool](https://github.com/SpriteStudio/SsOptionTool)：SpriteStudioの環境設定ファイルを管理するツールです。
 - [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)：複数のプロジェクトで使用されているssceを1枚に統合するツールです。
 - [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)：連番画像ファイルからSpriteStudioのアニメーションデータを作成するツールです。
+- [SsRenameTool](https://github.com/SpriteStudio/SsRenameTool):ssaeに含まれる全角のパーツ名を半角英数名にリネームします。
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
 ご好意で提供していただいたプログラムを公開しています。  
