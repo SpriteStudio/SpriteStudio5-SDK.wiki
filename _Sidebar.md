@@ -26,6 +26,7 @@
 - [SsOptionTool](https://github.com/SpriteStudio/SsOptionTool)
 - [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)
 - [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)
+- [SsRenameTool](https://github.com/SpriteStudio/SsRenameTool)
 
 ### SpriteStudio 5 3rdPartys
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
