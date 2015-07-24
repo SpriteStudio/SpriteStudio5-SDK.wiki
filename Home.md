@@ -122,18 +122,19 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
-1. 同じ内容の報告があった場合
+2. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
 
-1. 同じ内容の報告がない場合
+3. 同じ内容の報告がない場合
  - [New Issue]ボタンを押して新規作成します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
   - 同じ欄に、ご利用の SDK のバージョンを記載
  - [Submit new issue] を押して完了です。
 
-1. 再現データの添付が必要な場合
+4. 再現データの添付が必要な場合
  - メール添付にて送付してください。
  - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[SS5SDK]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
@@ -142,11 +143,12 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_question">質問を投稿する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
-1. 同じ内容の質問があった場合
+2. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
 
-1. 同じ内容の質問がない場合
+3. 同じ内容の質問がない場合
  - [New Issue]ボタンを押して新規作成します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
@@ -154,11 +156,12 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_request">要望を投稿する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
-1. 同じ内容の要望があった場合
+2. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
 
-1. 同じ内容の要望がない場合
+3. 同じ内容の要望がない場合
  - [New Issue]ボタンを押して新規作成します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入して、
