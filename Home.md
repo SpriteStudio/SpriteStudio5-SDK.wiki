@@ -110,7 +110,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">FAQ</a>
--(重要)投稿した内容について  
+- (重要)投稿した内容について  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
 #### <a name="target_label">対象を示すラベル
