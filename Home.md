@@ -110,6 +110,8 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">FAQ</a>
+-(重要)投稿した内容について  
+投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
 #### <a name="target_label">対象を示すラベル
 
@@ -122,7 +124,6 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug&state=open" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
-投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
 2. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -143,7 +144,6 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_question">質問を投稿する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
-投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
 2. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -156,7 +156,6 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 
 ### <a name="report_issue_request">要望を投稿する
 1. <a href="https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
-投稿した内容は全て公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 
 2. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
