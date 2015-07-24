@@ -103,6 +103,7 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [Ss5Converter For Unity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)：sspjをUnity2D形式のアニメーションにするコンバータです。  
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)：sspjを読み込みDirectXで表示するサンプルプログラムです。
 - [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)：sspjをUnityのUGUIアセット形式でアニメーションさせるプレイヤーです。  
+- [DxBase2015フレームワーク](https://github.com/WiZFramework/DxBase2015)：3D空間でのゲーム作成が可能なフレームワークです。SpriteStudioのアニメーションを再生する機能も備わっています。  
 
 ## <a name="inquiry">お問い合わせ
 
