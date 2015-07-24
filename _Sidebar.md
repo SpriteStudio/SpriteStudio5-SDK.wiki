@@ -32,6 +32,7 @@
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)
 - [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)
+- [DxBase2015フレームワーク](https://github.com/WiZFramework/DxBase2015)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
