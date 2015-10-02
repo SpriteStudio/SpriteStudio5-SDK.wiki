@@ -1,6 +1,6 @@
 ==============================================================================
 
-# OPTPiX SpriteStudio 5 SDK v1.4.6
+# OPTPiX SpriteStudio 5 SDK v1.5.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -28,10 +28,7 @@
 ご利用いただきますようお願い致します。  
 
 ## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
-  
-SSDK v1.4.5では新機能エフェクト機能を使用したアニメーションを使用した場合に、Ss5Converterからssbpファイルを作成するとワーニングの表示を行い、NULLパーツへ変換し出力する事でssbpの互換性を維持します。  
-事故を防ぐためにもOPTPiX SpriteStudio 5 SDK v1.4.5に付属されているSs5Converterへ更新していただきますようにお願いいたします。
+SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
   
 SpriteStudio5.5の新機能に対応したSSDKをv1.5.0として、sspbファイルの互換性のない形で作成する予定です。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とSS5.3.5のアニメーションが再生できるSS5Player(Cocos2d-x、ssbpLib等)を継続して使用する事を検討してください。  
