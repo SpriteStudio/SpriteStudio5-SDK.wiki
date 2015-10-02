@@ -30,7 +30,7 @@
 ## （重要）SpriteStudio5.5の対応について
 SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
   
-SpriteStudio5.5の新機能に対応したSSDKv1.5.0はSSDKv1.4.6とはsspbファイルの互換性がありません。  
+SpriteStudio5.5の新機能に対応したSSDKv1.5.0はSSDKv1.4.6とsspbファイルの互換性がありません。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とSS5.3.5のアニメーションが再生できるSS5Player(Cocos2d-x、ssbpLib等)を継続して使用する事を検討してください。  
 
 ## SDKのビルド方法について
