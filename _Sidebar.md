@@ -27,7 +27,7 @@
 - [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)
 - [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)
 - [SsRenameTool](https://github.com/SpriteStudio/SsRenameTool)
-
+- [SsipTypeCorrectionTool](https://github.com/SpriteStudio/SsipTypeCorrectionTool)
 ### SpriteStudio 5 3rdPartys
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)
