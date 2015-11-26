@@ -105,6 +105,8 @@ http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)：sspjを読み込みDirectXで表示するサンプルプログラムです。
 - [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)：sspjをUnityのUGUIアセット形式でアニメーションさせるプレイヤーです。  
 - [DxBase2015フレームワーク](https://github.com/WiZFramework/DxBase2015)：3Dゲーム作成が可能なフレームワークです。SpriteStudioのアニメーションを再生する機能も備わっています。  
+- [SpriteStudioForUnity](https://github.com/ootake/SpriteStudioForUnity)：SpriteStudioのアニメーションをUnity4以降に搭載されたMecanimを使用して再生するプレイヤーです。  
+- [SSPlayerForRPGMV](https://github.com/InabaByakko/SSPlayerForRPGMV)：SpriteStudioのアニメーションを<a href="https://tkool.jp/mv/" target="_blank">RPGツクールMV</a>上で使用するためのプラグインです。  
 
 ## <a name="inquiry">お問い合わせ
 
