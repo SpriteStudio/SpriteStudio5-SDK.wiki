@@ -1,6 +1,6 @@
 ==============================================================================
 
-# OPTPiX SpriteStudio 5 SDK v1.5.3
+# OPTPiX SpriteStudio 5 SDK v1.6.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -27,11 +27,14 @@
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
-## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
-  
-SpriteStudio5.5の新機能に対応したSSDKv1.5.0はSSDKv1.4.6とsspbファイルの互換性がありません。  
-プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とSS5.3.5のアニメーションが再生できるSS5Player(Cocos2d-x、ssbpLib等)を継続して使用する事を検討してください。  
+## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
+SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
+[フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+SS5Player For Cocos2d-x　の対応しているフォーマットバージョンを確認し、対応したSs5converterを使用してください。  
+フォーマットバージョンが異なる場合ssbpファイル読み込み時にエラーとなります。  
+プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合は動作している組み合わせを継続して使用する事を検討してください。  
+
+SS5Player(Cocos2d-x、ssbpLib等)を継続して使用する事を検討してください。  
 
 ## SDKのビルド方法について
 [SDKのビルド方法を参照してください。](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/SDK%E3%81%AE%E3%83%93%E3%83%AB%E3%83%89%E6%96%B9%E6%B3%95)  
