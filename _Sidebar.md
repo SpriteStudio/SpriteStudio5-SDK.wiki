@@ -34,6 +34,8 @@
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)
 - [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)
 - [DxBase2015フレームワーク](https://github.com/WiZFramework/DxBase2015)
+- [SpriteStudioForUnity](https://github.com/ootake/SpriteStudioForUnity)
+- [SSPlayerForRPGMV](https://github.com/InabaByakko/SSPlayerForRPGMV)
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
