@@ -29,7 +29,7 @@
 - [SsRenameTool](https://github.com/SpriteStudio/SsRenameTool)
 - [SsipTypeCorrectionTool](https://github.com/SpriteStudio/SsipTypeCorrectionTool)
 
-### SpriteStudio 5 3rdPartys
+### SpriteStudio 5 3rdParties
 - [Ss5ConverterForUnity2D](https://github.com/SpriteStudio3rdParty/Ss5ConverterForUnity2D)
 - [SS5ViewerDirectX](https://github.com/SpriteStudio3rdParty/SS5ViewerDirectX)
 - [SpriteStudioPlayerForUGUI](http://codebreak.com/git/cfmart/SpriteStudioPlayerForUGUI/)
