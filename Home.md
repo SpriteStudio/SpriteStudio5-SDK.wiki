@@ -20,8 +20,10 @@
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
-ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。　　
-[OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)や[GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)を参照してください。
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。  
+またアニメーション編集に役立つ外部ツールも公開していますので、以下のリンクを参照してみてください。  
+  - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
+  - [GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)  
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
