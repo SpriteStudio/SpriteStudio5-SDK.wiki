@@ -20,7 +20,7 @@
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
-ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。[SpriteStudio Players](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki#players)を参照してください。
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。[OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)を参照してください。
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
@@ -75,31 +75,6 @@ http://glew.sourceforge.net/
 http://www.glfw.org/  
 - anttweakbar  
 http://anttweakbar.sourceforge.net/doc/tools:anttweakbar:download  
-
-## <a name="players">SpriteStudio 5 Players  
-ゲームやアプリでのアニメーション制御に特化したプレイヤープログラムを公開しています。  
-目的のプラットフォームがある場合はそちらのプレイヤーの使用を検討してください。    
-- [SS5Player for Cocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)：Cocos2d-x用プレイヤープログラムです。  
-- [SS5Player for Unity](https://github.com/SpriteStudio/SS5PlayerForUnity/wiki)：Unity用プレイヤープログラムです。  
-- [SS5Player for Unreal Engine 4](https://github.com/SpriteStudio/SS5PlayerForUnrealEngine4/wiki)：Unreal Engine 4用プレイヤープログラムです。  
-- [SS5Player for PlayStationMobile](https://github.com/SpriteStudio/SS5PlayerForPlayStationMobile/wiki)：PlayStationMobileUnity用プレイヤープログラムです。  
-- [ssbpLib](https://github.com/SpriteStudio/ssbpLib/wiki)：アニメ再生を行うための汎用C++ライブラリです。
-- [ssbpLib for HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)：HSP用プレイヤープラグインです。
-
-## <a name="tools">SpriteStudio 5 Tools  
-プレイヤープログラムで利用するためのコンバータやSpriteStudio 5のプロジェクトを自動的に作成するようなサポートツールを公開しています。
-- [SS5ビューア](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%83%93%E3%83%A5%E3%83%BC%E3%82%A2)：sspjを読み込みアニメーションを確認できるビューアです。  
-- [Ss5Converter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)：汎用バイナリフォーマットssbpを作成するコンバータです。  
-- [plistConverter](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/plistConverter)：スプライトシート機能で作成したセル情報(plist)をxmlに変換するコンバータです。  
-- [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)：ssbpをC#等で使用しやすいxmlに変換するコンバータです。  
-- [PSDtoSS](https://github.com/SpriteStudio/PSDtoSS/wiki)：PSDファイルからsspj,ssce,ssaeを自動で作成するコンバータです。  
-- [TexturePacker To SS](https://github.com/SpriteStudio/TexturePackerToSS/wiki)：TexturePacker のアトラスを ssce 形式に変換するTexturePacker用のエクスポータです。
-- [FlashToSS](https://github.com/SpriteStudio/FlashToSS/wiki)：FlashのデータからSpriteStudio 5のデータを作成するコンバータです。  
-- [SsOptionTool](https://github.com/SpriteStudio/SsOptionTool)：SpriteStudioの環境設定ファイルを管理するツールです。
-- [SsMergeTool](https://github.com/SpriteStudio/SsMergeTool)：複数のプロジェクトで使用されているssceを1枚に統合するツールです。
-- [CellAnimeTool](https://github.com/SpriteStudio/CellAnimeTool)：連番画像ファイルからSpriteStudioのアニメーションデータを作成するツールです。
-- [SsRenameTool](https://github.com/SpriteStudio/SsRenameTool):ssaeに含まれる全角のパーツ名を半角英数名にリネームします。
-- [SsipTypeCorrectionTool](https://github.com/SpriteStudio/SsipTypeCorrectionTool):補間方法が設定できないアトリビュートへ設定された補間方法をなしに修正します。
 
 ## <a name="3rdPartys">SpriteStudio 5 3rdPartys  
 ご好意で提供していただいたプログラムを公開しています。  
