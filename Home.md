@@ -1,22 +1,22 @@
 ==============================================================================
 
-# SpriteStudio 5 SDK v1.6.2
+# SpriteStudio 5 SDK v1.7.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
 ==============================================================================
 
 ## <a name="abut">概要  
-本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。
+本SDKは、[OPTPiX SpriteStudio 5](http://www.webtech.co.jp/spritestudio/)で製作されたデータ(sspj,ssce,ssae)をユーザーの皆様の再生環境に応じて柔軟にご利用いただくためのライブラリ、およびツール群で構成されます。  
 
-- sspjLib :SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。
+- sspjLib :SpriteStudioのプロジェクトファイルsspjを解析するためのライブラリです。  
   - ローダー：SpriteStudio 5 形式のファイル(sspj、ssae、ssce）の読み込みモジュール  
   - アニメータ：座標変換、補間計算などを行うアニメーションモジュール  
   - ドローワー：OpenGL を利用した描画モジュール  ※[DirectX 版は現在対応中です](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues/2)  
 
-- Tools：ライブラリを使用して作成されたツールです。
- - ビューアー：Windows/Mac 用ビューアーサンプル
- - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。
+- Tools：ライブラリを使用して作成されたツールです。  
+ - ビューアー：Windows/Mac 用ビューアーサンプル  
+ - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。  
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
@@ -27,7 +27,11 @@
 何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
 ご利用いただきますようお願い致します。  
 
-## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
+## 対応するSpriteStudioのバージョンについて  
+SpriteStudio5 SDK Ver1.7.xはSpriteStudio5.7に対応しております。 
+エフェクトの挙動がSpriteStudio5.7と同等になります。 
+
+## SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
 [フォーマットバージョンの一覧はこちら](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
 SS5Player(ForCocos2d-x、ssbplib)の対応しているフォーマットバージョンを確認し、対応したSs5converterを使用してください。  
