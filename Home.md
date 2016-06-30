@@ -20,7 +20,8 @@
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
-ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。[OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)を参照してください。
+ゲームやアプリで使用する場合は、アニメーション制御に特化したプレイヤープログラムを公開しております。　　
+[OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)や[GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)を参照してください。
 
 - 免責事項  
 本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
@@ -28,8 +29,8 @@
 ご利用いただきますようお願い致します。  
 
 ## 対応するSpriteStudioのバージョンについて  
-SpriteStudio5 SDK Ver1.7.xはSpriteStudio5.7に対応しております。 
-エフェクトの挙動がSpriteStudio5.7と同等になります。 
+SpriteStudio5 SDK Ver1.7.xはSpriteStudio5.7.xに対応しております。 
+エフェクトの挙動がSpriteStudio5.7.xと同等になります。 
 
 ## SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
