@@ -9,11 +9,12 @@
 - [更新履歴master](https://github.com/SpriteStudio/SpriteStudio5-SDK/commits/master)
 - [更新履歴develop](https://github.com/SpriteStudio/SpriteStudio5-SDK/commits/develop)
 
-### SS5Player、便利なツール
-### 有志の方が公開しているプログラム
+### SS5Player、便利なツール  
   - [OPTPiX ヘルプセンター](http://www.webtech.co.jp/help/ja/spritestudio/download/forprogrammer/)  
   - [GitHubのSpriteStudioリポジトリ](https://github.com/SpriteStudio?tab=repositories)  
-  - [SpriteStudio 5 3rdParties](http://spritestudio3rdparty.github.io/)
+
+### SpriteStudio 5 3rdParties  
+  - [SpriteStudio 5 3rdParties](http://spritestudio3rdparty.github.io/)  
 
 ### その他
 - [sspj,ssae,ssce のフォーマット](http://spritestudio.github.io/SpriteStudio5-SDK/SDK/index.html#SpriteStudioのXMLデータ構造について)
