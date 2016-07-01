@@ -31,8 +31,9 @@
 ご利用いただきますようお願い致します。  
 
 ## 対応するSpriteStudioのバージョンについて  
-SpriteStudio5 SDK Ver1.7.xはSpriteStudio5.7.xに対応しております。 
-エフェクトの挙動がSpriteStudio5.7.xと同等になります。 
+SpriteStudio5 SDK Ver1.7.0はSpriteStudio5.7.0に対応しております。 
+エフェクトの挙動がSpriteStudio5.7.0と同等になります。 
+SDKをアップデートする場合、SpriteStudio5.7.0でエフェクトの挙動を確認、調整して使用してください。 
 
 ## SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
