@@ -16,7 +16,8 @@
 
 - Tools：ライブラリを使用して作成されたツールです。  
  - ビューアー：Windows/Mac 用ビューアーサンプル  
- - [コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+ - コンバータ：sspjファイルから汎用バイナリファイルssbpへ変換します。  
+ - [コンバータの取得はこちらから](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
 - 想定している用途  
 本SDKの用途としては、sspjを解析して新たなプラットフォーム用プレイヤーを作成する、必要な形にデータを加工するツールの作成となります。  
