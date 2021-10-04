@@ -2,7 +2,7 @@
 
 # SpriteStudio 5 SDK v1.7.1
 
-  Copyright(C) Web Technology Corp. All rights reserved.
+Copyright © CRI Middleware Co., Ltd.
 
 ========================================================
 
@@ -122,9 +122,9 @@ Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し
 
 ========================================================
 
-株式会社ウェブテクノロジ  
-http://www.webtech.co.jp/  
-Copyright(C) Web Technology Corp.  
+株式会社ＣＲＩ・ミドルウェア
+​https://www.cri-mw.co.jp/
+Copyright © CRI Middleware Co., Ltd.
 
 ========================================================
 
